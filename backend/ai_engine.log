@@ -1,0 +1,949 @@
+2025-07-17 16:24:56,084 - __main__ - INFO - Starting batch processing (limit: 100)
+2025-07-17 16:24:56,162 - __main__ - INFO - Found 1 pending resumes
+2025-07-17 16:24:56,162 - __main__ - INFO - Processing resume 6878ce508fe7f6a7178f5170
+2025-07-17 16:24:56,225 - __main__ - INFO - Extracting text from http://localhost:5000/uploads/Abdullah_CV_1752751467576_3646.pdf
+2025-07-17 16:24:56,511 - __main__ - INFO - Parsing resume sections for 6878ce508fe7f6a7178f5170
+2025-07-17 16:24:59,058 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-17 16:24:59,147 - db - INFO - Resume 6878ce508fe7f6a7178f5170 updated successfully
+2025-07-17 16:24:59,149 - __main__ - INFO - Generating embedding for 6878ce508fe7f6a7178f5170
+2025-07-17 16:24:59,437 - db - INFO - Embedding saved for resume 6878ce508fe7f6a7178f5170
+2025-07-17 16:24:59,504 - __main__ - INFO - Generating embeddings for 1 new jobs...
+2025-07-17 16:24:59,504 - embedding - ERROR - Error generating job embedding: 'str' object has no attribute 'get'
+2025-07-17 16:24:59,576 - db - INFO - Embedding saved for job 6878aa937a660cc518c39f53
+2025-07-17 16:24:59,576 - __main__ - INFO - Finding job matches for 6878ce508fe7f6a7178f5170
+2025-07-17 16:25:01,031 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-17 16:25:01,031 - matcher - INFO - Groq Match Result: After analyzing the resume and the job postings, I've matched the most relevant jobs to the candidate's skills and experience. Here are the top 5 matches:
+
+[
+  {
+    "job_id": "68743d2a24e2e3c6528070ac",
+    "reason": "The job requires a MERN Stack dev, but the candidate has expertise in React JS, which is a key technology in the MERN stack. Although the candidate doesn't have direct experience with the entire MERN stack, their React JS skills make them a strong candidate for this role."
+  }
+]
+
+Note that there are no other matches that closely align with the candidate's skills and experience. The other job postings require skills in Cyber Security, PHP, or other technologies that are not mentioned in the candidate's resume.
+2025-07-17 16:25:01,031 - matcher - INFO - Matched 1 jobs for resume 6878ce508fe7f6a7178f5170
+2025-07-17 16:25:01,031 - matcher - INFO -  Attempting to save 1 matches for resume 6878ce508fe7f6a7178f5170 and user 6878cd1e4e84bd4d40ad628a
+2025-07-17 16:25:01,120 - db - INFO - Saved 1 matches for resume 6878ce508fe7f6a7178f5170 (user: 6878cd1e4e84bd4d40ad628a)
+2025-07-17 16:25:01,120 - matcher - INFO - Saved 1 matches for resume 6878ce508fe7f6a7178f5170 (user: 6878cd1e4e84bd4d40ad628a)
+2025-07-17 16:25:01,208 - __main__ - INFO - Found 1 matches for 6878ce508fe7f6a7178f5170
+2025-07-17 16:25:01,208 - __main__ - ERROR - Error processing resume 6878ce508fe7f6a7178f5170: DatabaseManager.save_matches_with_user() got an unexpected keyword argument 'matches'
+2025-07-17 16:25:01,274 - db - INFO - Resume 6878ce508fe7f6a7178f5170 updated successfully
+2025-07-17 16:25:01,274 - __main__ - INFO - Batch processing complete: 0 processed, 1 failed
+2025-07-17 16:25:01,274 - __main__ - INFO - Batch processing results: {'processed': 0, 'failed': 1, 'total': 1}
+2025-07-17 16:25:01,339 - db - INFO - Database connection closed
+2025-07-17 16:25:01,355 - __main__ - INFO - AI Engine shutdown complete
+2025-07-17 16:38:08,499 - __main__ - INFO - Starting batch processing (limit: 100)
+2025-07-17 16:38:08,555 - __main__ - INFO - Found 1 pending resumes
+2025-07-17 16:38:08,555 - __main__ - INFO - Processing resume 6878ce508fe7f6a7178f5170
+2025-07-17 16:38:08,620 - __main__ - INFO - Extracting text from http://localhost:5000/uploads/Muhammad-Asad_jamil(cv)_1752752278525_2693.pdf
+2025-07-17 16:38:08,969 - __main__ - INFO - Parsing resume sections for 6878ce508fe7f6a7178f5170
+2025-07-17 16:38:11,488 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-17 16:38:11,567 - db - INFO - Resume 6878ce508fe7f6a7178f5170 updated successfully
+2025-07-17 16:38:11,567 - __main__ - INFO - Generating embedding for 6878ce508fe7f6a7178f5170
+2025-07-17 16:38:11,568 - embedding - ERROR - Error generating resume embedding: sequence item 0: expected str instance, dict found
+2025-07-17 16:38:11,568 - __main__ - INFO - Successfully processed resume 6878ce508fe7f6a7178f5170 in 3.01 seconds
+2025-07-17 16:38:11,568 - __main__ - INFO - Batch processing complete: 1 processed, 0 failed
+2025-07-17 16:38:11,568 - __main__ - INFO - Batch processing results: {'processed': 1, 'failed': 0, 'total': 1}
+2025-07-17 16:38:11,644 - db - INFO - Database connection closed
+2025-07-17 16:38:11,644 - __main__ - INFO - AI Engine shutdown complete
+2025-07-17 17:04:54,410 - __main__ - INFO - Starting batch processing (limit: 100)
+2025-07-17 17:04:54,472 - __main__ - INFO - Found 1 pending resumes
+2025-07-17 17:04:54,472 - __main__ - INFO - Processing resume 6878ce508fe7f6a7178f5170
+2025-07-17 17:04:54,542 - __main__ - INFO - Extracting text from http://localhost:5000/uploads/Muhammad-Asad_jamil(cv)_1752753886460_8471.pdf
+2025-07-17 17:04:54,862 - __main__ - INFO - Parsing resume sections for 6878ce508fe7f6a7178f5170
+2025-07-17 17:04:56,429 - __main__ - INFO - Starting batch processing (limit: 100)
+2025-07-17 17:04:56,505 - __main__ - INFO - Found 1 pending resumes
+2025-07-17 17:04:56,506 - __main__ - INFO - Processing resume 6878ce508fe7f6a7178f5170
+2025-07-17 17:04:56,565 - __main__ - INFO - Extracting text from http://localhost:5000/uploads/Muhammad-Asad_jamil(cv)_1752753886460_8471.pdf
+2025-07-17 17:04:56,930 - __main__ - INFO - Parsing resume sections for 6878ce508fe7f6a7178f5170
+2025-07-17 17:04:58,124 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-17 17:04:58,214 - db - INFO - Resume 6878ce508fe7f6a7178f5170 updated successfully
+2025-07-17 17:04:58,215 - __main__ - INFO - Generating embedding for 6878ce508fe7f6a7178f5170
+2025-07-17 17:04:58,215 - embedding - ERROR - Error generating resume embedding: sequence item 0: expected str instance, dict found
+2025-07-17 17:04:58,216 - __main__ - INFO - Successfully processed resume 6878ce508fe7f6a7178f5170 in 3.74 seconds
+2025-07-17 17:04:58,216 - __main__ - INFO - Batch processing complete: 1 processed, 0 failed
+2025-07-17 17:04:58,216 - __main__ - INFO - Batch processing results: {'processed': 1, 'failed': 0, 'total': 1}
+2025-07-17 17:04:58,274 - db - INFO - Database connection closed
+2025-07-17 17:04:58,274 - __main__ - INFO - AI Engine shutdown complete
+2025-07-17 17:04:59,284 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-17 17:04:59,365 - db - INFO - Resume 6878ce508fe7f6a7178f5170 updated successfully
+2025-07-17 17:04:59,365 - __main__ - INFO - Generating embedding for 6878ce508fe7f6a7178f5170
+2025-07-17 17:04:59,365 - embedding - ERROR - Error generating resume embedding: sequence item 0: expected str instance, dict found
+2025-07-17 17:04:59,365 - __main__ - INFO - Successfully processed resume 6878ce508fe7f6a7178f5170 in 2.86 seconds
+2025-07-17 17:04:59,365 - __main__ - INFO - Batch processing complete: 1 processed, 0 failed
+2025-07-17 17:04:59,365 - __main__ - INFO - Batch processing results: {'processed': 1, 'failed': 0, 'total': 1}
+2025-07-17 17:04:59,444 - db - INFO - Database connection closed
+2025-07-17 17:04:59,444 - __main__ - INFO - AI Engine shutdown complete
+2025-07-17 17:21:55,010 - __main__ - INFO - Starting batch processing (limit: 100)
+2025-07-17 17:21:55,076 - __main__ - INFO - Found 1 pending resumes
+2025-07-17 17:21:55,076 - __main__ - INFO - Processing resume 6878ce508fe7f6a7178f5170
+2025-07-17 17:21:55,147 - __main__ - INFO - Extracting text from http://localhost:5000/uploads/Muhammad-Asad_jamil(cv)_1752754900609_2280.pdf
+2025-07-17 17:21:55,714 - __main__ - INFO - Parsing resume sections for 6878ce508fe7f6a7178f5170
+2025-07-17 17:21:58,852 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-17 17:21:58,925 - db - INFO - Resume 6878ce508fe7f6a7178f5170 updated successfully
+2025-07-17 17:21:58,925 - __main__ - INFO - Generating embedding for 6878ce508fe7f6a7178f5170
+2025-07-17 17:21:58,925 - embedding - ERROR - Error generating resume embedding: sequence item 0: expected str instance, dict found
+2025-07-17 17:21:58,925 - __main__ - INFO - Successfully processed resume 6878ce508fe7f6a7178f5170 in 3.85 seconds
+2025-07-17 17:21:58,925 - __main__ - INFO - Batch processing complete: 1 processed, 0 failed
+2025-07-17 17:21:58,925 - __main__ - INFO - Batch processing results: {'processed': 1, 'failed': 0, 'total': 1}
+2025-07-17 17:21:58,998 - db - INFO - Database connection closed
+2025-07-17 17:21:58,998 - __main__ - INFO - AI Engine shutdown complete
+2025-07-17 17:49:26,438 - __main__ - INFO - Starting batch processing (limit: 100)
+2025-07-17 17:49:26,514 - __main__ - INFO - Found 1 pending resumes
+2025-07-17 17:49:26,514 - __main__ - INFO - Processing resume 6878ce508fe7f6a7178f5170
+2025-07-17 17:49:26,579 - __main__ - INFO - Extracting text from http://localhost:5000/uploads/Abdullah_CV_1752756549155_2652.pdf
+2025-07-17 17:49:26,902 - __main__ - INFO - Parsing resume sections for 6878ce508fe7f6a7178f5170
+2025-07-17 17:49:28,916 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-17 17:49:28,993 - db - INFO - Resume 6878ce508fe7f6a7178f5170 updated successfully
+2025-07-17 17:49:28,993 - __main__ - INFO - Generating embedding for 6878ce508fe7f6a7178f5170
+2025-07-17 17:49:29,149 - db - INFO - Embedding saved for resume 6878ce508fe7f6a7178f5170
+2025-07-17 17:49:29,215 - __main__ - INFO - Finding job matches for 6878ce508fe7f6a7178f5170
+2025-07-17 17:49:30,889 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-17 17:49:30,889 - matcher - INFO - Groq Match Result: After analyzing the resume and job descriptions, I've found the following matches:
+
+[
+  {
+    "job_id": "68743d2a24e2e3c6528070ac",
+    "reason": "The job requires a MERN Stack dev, and although the candidate's skills are more focused on React JS and Django, they have experience with JavaScript, which is a key component of the MERN Stack."
+  }
+]
+
+Note that there are no other jobs that closely match the candidate's skills and experience. The Cyber Security and PHP Dev jobs require specific skills that are not mentioned in the candidate's resume.
+2025-07-17 17:49:30,896 - matcher - INFO - Matched 1 jobs for resume 6878ce508fe7f6a7178f5170
+2025-07-17 17:49:30,897 - matcher - INFO -  Attempting to save 1 matches for resume 6878ce508fe7f6a7178f5170 and user 6878cd1e4e84bd4d40ad628a
+2025-07-17 17:49:30,970 - db - INFO - Saved 1 matches for resume 6878ce508fe7f6a7178f5170 (user: 6878cd1e4e84bd4d40ad628a)
+2025-07-17 17:49:30,970 - matcher - INFO - Saved 1 matches for resume 6878ce508fe7f6a7178f5170 (user: 6878cd1e4e84bd4d40ad628a)
+2025-07-17 17:49:30,981 - __main__ - INFO - Found 1 matches for 6878ce508fe7f6a7178f5170
+2025-07-17 17:49:30,983 - __main__ - ERROR - Error processing resume 6878ce508fe7f6a7178f5170: DatabaseManager.save_matches_with_user() got an unexpected keyword argument 'matches'
+2025-07-17 17:49:31,061 - db - INFO - Resume 6878ce508fe7f6a7178f5170 updated successfully
+2025-07-17 17:49:31,061 - __main__ - INFO - Batch processing complete: 0 processed, 1 failed
+2025-07-17 17:49:31,061 - __main__ - INFO - Batch processing results: {'processed': 0, 'failed': 1, 'total': 1}
+2025-07-17 17:49:31,132 - db - INFO - Database connection closed
+2025-07-17 17:49:31,132 - __main__ - INFO - AI Engine shutdown complete
+2025-07-17 17:59:03,320 - __main__ - INFO - Starting batch processing (limit: 100)
+2025-07-17 17:59:03,385 - __main__ - INFO - Found 1 pending resumes
+2025-07-17 17:59:03,385 - __main__ - INFO - Processing resume 6878ce508fe7f6a7178f5170
+2025-07-17 17:59:03,449 - __main__ - INFO - Extracting text from http://localhost:5000/uploads/Abdullah_CV_1752757126686_8090.pdf
+2025-07-17 17:59:03,749 - __main__ - INFO - Parsing resume sections for 6878ce508fe7f6a7178f5170
+2025-07-17 17:59:05,730 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-17 17:59:05,795 - db - INFO - Resume 6878ce508fe7f6a7178f5170 updated successfully
+2025-07-17 17:59:05,795 - __main__ - INFO - Generating embedding for 6878ce508fe7f6a7178f5170
+2025-07-17 17:59:05,937 - db - INFO - Embedding saved for resume 6878ce508fe7f6a7178f5170
+2025-07-17 17:59:06,002 - __main__ - INFO - Finding job matches for 6878ce508fe7f6a7178f5170
+2025-07-17 17:59:07,161 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-17 17:59:07,161 - matcher - INFO - Groq Match Result: After analyzing the resume and the job postings, I've come up with the following matches:
+
+[
+  {
+    "job_id": "68743d2a24e2e3c6528070ac",
+    "reason": "The job requires a MERN Stack dev, and although the candidate's skills are more focused on React JS and Django, they have experience with JavaScript which is a crucial part of the MERN stack."
+  }
+]
+
+Note that there are no other matches that align closely with the candidate's skills and experience. The other job postings are for Cyber Security and PHP development, which are not relevant to the candidate's background.
+2025-07-17 17:59:07,161 - matcher - INFO - Matched 1 jobs for resume 6878ce508fe7f6a7178f5170
+2025-07-17 17:59:07,161 - matcher - INFO -  Attempting to save 1 matches for resume 6878ce508fe7f6a7178f5170 and user 6878cd1e4e84bd4d40ad628a
+2025-07-17 17:59:07,224 - db - INFO - Saved 1 matches for resume 6878ce508fe7f6a7178f5170 (user: 6878cd1e4e84bd4d40ad628a)
+2025-07-17 17:59:07,224 - matcher - INFO - Saved 1 matches for resume 6878ce508fe7f6a7178f5170 (user: 6878cd1e4e84bd4d40ad628a)
+2025-07-17 17:59:07,240 - __main__ - INFO - Found 1 matches for 6878ce508fe7f6a7178f5170
+2025-07-17 17:59:07,240 - __main__ - ERROR - Error processing resume 6878ce508fe7f6a7178f5170: DatabaseManager.save_matches_with_user() got an unexpected keyword argument 'matches'
+2025-07-17 17:59:07,304 - db - INFO - Resume 6878ce508fe7f6a7178f5170 updated successfully
+2025-07-17 17:59:07,304 - __main__ - INFO - Batch processing complete: 0 processed, 1 failed
+2025-07-17 17:59:07,304 - __main__ - INFO - Batch processing results: {'processed': 0, 'failed': 1, 'total': 1}
+2025-07-17 17:59:07,377 - db - INFO - Database connection closed
+2025-07-17 17:59:07,377 - __main__ - INFO - AI Engine shutdown complete
+2025-07-17 18:02:36,607 - __main__ - INFO - Starting batch processing (limit: 100)
+2025-07-17 18:02:36,673 - __main__ - INFO - Found 1 pending resumes
+2025-07-17 18:02:36,673 - __main__ - INFO - Processing resume 6878ce508fe7f6a7178f5170
+2025-07-17 18:02:36,735 - __main__ - INFO - Extracting text from http://localhost:5000/uploads/Abdullah_CV_1752757341758_1507.pdf
+2025-07-17 18:02:36,934 - __main__ - INFO - Parsing resume sections for 6878ce508fe7f6a7178f5170
+2025-07-17 18:02:38,617 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-17 18:02:38,685 - db - INFO - Resume 6878ce508fe7f6a7178f5170 updated successfully
+2025-07-17 18:02:38,685 - __main__ - INFO - Generating embedding for 6878ce508fe7f6a7178f5170
+2025-07-17 18:02:38,792 - db - INFO - Embedding saved for resume 6878ce508fe7f6a7178f5170
+2025-07-17 18:02:38,856 - __main__ - INFO - Finding job matches for 6878ce508fe7f6a7178f5170
+2025-07-17 18:02:40,718 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-17 18:02:40,734 - matcher - INFO - Groq Match Result: Based on the resume and job descriptions, here are the top 5 job matches:
+
+[
+  {
+    "job_id": "68743d2a24e2e3c6528070ac",
+    "reason": "The job requires a MERN Stack dev, and although the resume doesn't explicitly mention MERN, it does highlight expertise in React JS, which is a key component of the MERN stack."
+  }
+]
+
+Note: Unfortunately, there are no other jobs that closely match the skills and experience mentioned in the resume. The other jobs require different skill sets (Cyber Security, PHP Dev) that are not mentioned in the resume.
+2025-07-17 18:02:40,734 - matcher - INFO - Matched 1 jobs for resume 6878ce508fe7f6a7178f5170
+2025-07-17 18:02:40,734 - matcher - INFO -  Attempting to save 1 matches for resume 6878ce508fe7f6a7178f5170 and user 6878cd1e4e84bd4d40ad628a
+2025-07-17 18:02:40,799 - db - INFO - Saved 1 matches for resume 6878ce508fe7f6a7178f5170 (user: 6878cd1e4e84bd4d40ad628a)
+2025-07-17 18:02:40,799 - matcher - INFO - Saved 1 matches for resume 6878ce508fe7f6a7178f5170 (user: 6878cd1e4e84bd4d40ad628a)
+2025-07-17 18:02:40,815 - __main__ - INFO - Found 1 matches for 6878ce508fe7f6a7178f5170
+2025-07-17 18:02:40,815 - __main__ - ERROR - Error processing resume 6878ce508fe7f6a7178f5170: DatabaseManager.save_matches_with_user() got an unexpected keyword argument 'matches'
+2025-07-17 18:02:40,887 - db - INFO - Resume 6878ce508fe7f6a7178f5170 updated successfully
+2025-07-17 18:02:40,887 - __main__ - INFO - Batch processing complete: 0 processed, 1 failed
+2025-07-17 18:02:40,887 - __main__ - INFO - Batch processing results: {'processed': 0, 'failed': 1, 'total': 1}
+2025-07-17 18:02:40,946 - db - INFO - Database connection closed
+2025-07-17 18:02:40,946 - __main__ - INFO - AI Engine shutdown complete
+2025-07-17 18:05:49,607 - __main__ - INFO - Starting batch processing (limit: 100)
+2025-07-17 18:05:49,689 - __main__ - INFO - Found 1 pending resumes
+2025-07-17 18:05:49,689 - __main__ - INFO - Processing resume 6878ce508fe7f6a7178f5170
+2025-07-17 18:05:49,755 - __main__ - INFO - Extracting text from http://localhost:5000/uploads/Abdullah_CV_1752757533262_6559.pdf
+2025-07-17 18:05:50,080 - __main__ - INFO - Parsing resume sections for 6878ce508fe7f6a7178f5170
+2025-07-17 18:05:51,762 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-17 18:05:51,828 - db - INFO - Resume 6878ce508fe7f6a7178f5170 updated successfully
+2025-07-17 18:05:51,828 - __main__ - INFO - Generating embedding for 6878ce508fe7f6a7178f5170
+2025-07-17 18:05:51,970 - db - INFO - Embedding saved for resume 6878ce508fe7f6a7178f5170
+2025-07-17 18:05:52,034 - __main__ - INFO - Finding job matches for 6878ce508fe7f6a7178f5170
+2025-07-17 18:05:53,696 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-17 18:05:53,698 - matcher - INFO - Groq Match Result: After analyzing the resume and job descriptions, I've matched the resume to the most relevant jobs. Here are the top 5 matches:
+
+[
+  {
+    "job_id": "68743d2a24e2e3c6528070ac",
+    "reason": "The job requires a MERN Stack dev, and although the resume doesn't explicitly mention MERN, the candidate has experience with React JS, which is a key component of the MERN stack."
+  }
+]
+
+Note that there are no other matches that closely align with the candidate's skills and experience. The other job descriptions don't mention specific technologies or skills that match the candidate's profile.
+2025-07-17 18:05:53,700 - matcher - INFO - Matched 1 jobs for resume 6878ce508fe7f6a7178f5170
+2025-07-17 18:05:53,700 - matcher - INFO -  Attempting to save 1 matches for resume 6878ce508fe7f6a7178f5170 and user 6878cd1e4e84bd4d40ad628a
+2025-07-17 18:05:53,766 - db - INFO - Saved 1 matches for resume 6878ce508fe7f6a7178f5170 (user: 6878cd1e4e84bd4d40ad628a)
+2025-07-17 18:05:53,766 - matcher - INFO - Saved 1 matches for resume 6878ce508fe7f6a7178f5170 (user: 6878cd1e4e84bd4d40ad628a)
+2025-07-17 18:05:53,777 - __main__ - INFO - Found 1 matches for 6878ce508fe7f6a7178f5170
+2025-07-17 18:05:53,779 - __main__ - ERROR - Error processing resume 6878ce508fe7f6a7178f5170: DatabaseManager.save_matches_with_user() got an unexpected keyword argument 'matches'
+2025-07-17 18:05:53,849 - db - INFO - Resume 6878ce508fe7f6a7178f5170 updated successfully
+2025-07-17 18:05:53,849 - __main__ - INFO - Batch processing complete: 0 processed, 1 failed
+2025-07-17 18:05:53,851 - __main__ - INFO - Batch processing results: {'processed': 0, 'failed': 1, 'total': 1}
+2025-07-17 18:05:53,921 - db - INFO - Database connection closed
+2025-07-17 18:05:53,921 - __main__ - INFO - AI Engine shutdown complete
+2025-07-17 18:06:25,311 - __main__ - INFO - Starting batch processing (limit: 100)
+2025-07-17 18:06:25,375 - __main__ - INFO - Found 1 pending resumes
+2025-07-17 18:06:25,390 - __main__ - INFO - Processing resume 6878ce508fe7f6a7178f5170
+2025-07-17 18:06:25,438 - __main__ - INFO - Extracting text from http://localhost:5000/uploads/Muhammad-Asad_jamil(cv)_1752757570585_7435.pdf
+2025-07-17 18:06:25,938 - __main__ - INFO - Parsing resume sections for 6878ce508fe7f6a7178f5170
+2025-07-17 18:06:28,400 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-17 18:06:28,472 - db - INFO - Resume 6878ce508fe7f6a7178f5170 updated successfully
+2025-07-17 18:06:28,473 - __main__ - INFO - Generating embedding for 6878ce508fe7f6a7178f5170
+2025-07-17 18:06:28,473 - embedding - ERROR - Error generating resume embedding: sequence item 0: expected str instance, dict found
+2025-07-17 18:06:28,474 - __main__ - INFO - Successfully processed resume 6878ce508fe7f6a7178f5170 in 3.08 seconds
+2025-07-17 18:06:28,474 - __main__ - INFO - Batch processing complete: 1 processed, 0 failed
+2025-07-17 18:06:28,474 - __main__ - INFO - Batch processing results: {'processed': 1, 'failed': 0, 'total': 1}
+2025-07-17 18:06:28,540 - db - INFO - Database connection closed
+2025-07-17 18:06:28,540 - __main__ - INFO - AI Engine shutdown complete
+2025-07-17 18:29:16,783 - __main__ - INFO - Starting batch processing (limit: 100)
+2025-07-17 18:29:16,849 - __main__ - INFO - Found 1 pending resumes
+2025-07-17 18:29:16,849 - __main__ - INFO - Processing resume 6878ce508fe7f6a7178f5170
+2025-07-17 18:29:16,920 - __main__ - INFO - Extracting text from http://localhost:5000/uploads/Muhammad-Asad_jamil(cv)_1752758943978_8233.pdf
+2025-07-17 18:29:17,399 - __main__ - INFO - Parsing resume sections for 6878ce508fe7f6a7178f5170
+2025-07-17 18:29:20,345 - __main__ - INFO - Processing interrupted by user
+2025-07-17 18:29:20,409 - db - INFO - Database connection closed
+2025-07-17 18:29:20,409 - __main__ - INFO - AI Engine shutdown complete
+2025-07-17 18:29:55,522 - __main__ - INFO - Starting batch processing (limit: 100)
+2025-07-17 18:29:55,596 - __main__ - INFO - Found 1 pending resumes
+2025-07-17 18:29:55,597 - __main__ - INFO - Processing resume 6878ce508fe7f6a7178f5170
+2025-07-17 18:29:55,659 - __main__ - INFO - Extracting text from http://localhost:5000/uploads/Muhammad-Asad_jamil(cv)_1752758983511_7248.pdf
+2025-07-17 18:29:55,993 - __main__ - INFO - Parsing resume sections for 6878ce508fe7f6a7178f5170
+2025-07-17 18:29:59,101 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-17 18:29:59,165 - db - INFO - Resume 6878ce508fe7f6a7178f5170 updated successfully
+2025-07-17 18:29:59,165 - __main__ - INFO - Generating embedding for 6878ce508fe7f6a7178f5170
+2025-07-17 18:29:59,165 - embedding - ERROR - Error generating resume embedding: sequence item 0: expected str instance, dict found
+2025-07-17 18:29:59,178 - __main__ - INFO - Successfully processed resume 6878ce508fe7f6a7178f5170 in 3.57 seconds
+2025-07-17 18:29:59,178 - __main__ - INFO - Batch processing complete: 1 processed, 0 failed
+2025-07-17 18:29:59,178 - __main__ - INFO - Batch processing results: {'processed': 1, 'failed': 0, 'total': 1}
+2025-07-17 18:29:59,247 - db - INFO - Database connection closed
+2025-07-17 18:29:59,247 - __main__ - INFO - AI Engine shutdown complete
+2025-07-24 10:10:24,856 - __main__ - INFO - Starting batch processing (limit: 100)
+2025-07-24 10:10:24,940 - __main__ - INFO - Found 1 pending resumes
+2025-07-24 10:10:24,940 - __main__ - INFO - Processing resume 6878ce508fe7f6a7178f5170
+2025-07-24 10:10:25,009 - __main__ - INFO - Extracting text from http://localhost:5000/uploads/Abdullah_CV_1753333792052_4025.pdf
+2025-07-24 10:10:25,203 - __main__ - INFO - Parsing resume sections for 6878ce508fe7f6a7178f5170
+2025-07-24 10:10:26,399 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-24 10:10:26,538 - db - INFO - Resume 6878ce508fe7f6a7178f5170 updated successfully
+2025-07-24 10:10:26,538 - __main__ - INFO - Generating embedding for 6878ce508fe7f6a7178f5170
+2025-07-24 10:10:27,331 - db - INFO - Embedding saved for resume 6878ce508fe7f6a7178f5170
+2025-07-24 10:10:27,431 - __main__ - INFO - Finding job matches for 6878ce508fe7f6a7178f5170
+2025-07-24 10:10:28,762 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-24 10:10:28,764 - matcher - INFO - Groq Match Result: After analyzing the resume and job descriptions, I've matched the most relevant jobs to the candidate's skills and experience. Here are the top 5 matches:
+
+[
+  {
+    "job_id": "68743d2a24e2e3c6528070ac",
+    "reason": "The job requires a MERN Stack dev, and although the candidate's skills are more focused on React JS and Django, they have experience with JavaScript, which is a key component of the MERN Stack."
+  }
+]
+
+Note that there are no other jobs that closely match the candidate's skills and experience. The other job descriptions are not related to the candidate's expertise in React JS and Django, and they don't have experience in Cyber Security or PHP development.
+2025-07-24 10:10:28,766 - matcher - INFO - Matched 1 jobs for resume 6878ce508fe7f6a7178f5170
+2025-07-24 10:10:28,766 - matcher - INFO -  Attempting to save 1 matches for resume 6878ce508fe7f6a7178f5170 and user 6878cd1e4e84bd4d40ad628a
+2025-07-24 10:10:28,842 - db - INFO - Saved 1 matches for resume 6878ce508fe7f6a7178f5170 (user: 6878cd1e4e84bd4d40ad628a)
+2025-07-24 10:10:28,842 - matcher - INFO - Saved 1 matches for resume 6878ce508fe7f6a7178f5170 (user: 6878cd1e4e84bd4d40ad628a)
+2025-07-24 10:10:28,927 - __main__ - INFO - Found 1 matches for 6878ce508fe7f6a7178f5170
+2025-07-24 10:10:28,927 - __main__ - ERROR - Error processing resume 6878ce508fe7f6a7178f5170: DatabaseManager.save_matches_with_user() got an unexpected keyword argument 'matches'
+2025-07-24 10:10:29,017 - db - INFO - Resume 6878ce508fe7f6a7178f5170 updated successfully
+2025-07-24 10:10:29,017 - __main__ - INFO - Batch processing complete: 0 processed, 1 failed
+2025-07-24 10:10:29,018 - __main__ - INFO - Batch processing results: {'processed': 0, 'failed': 1, 'total': 1}
+2025-07-24 10:10:29,098 - db - INFO - Database connection closed
+2025-07-24 10:10:29,098 - __main__ - INFO - AI Engine shutdown complete
+2025-07-26 18:12:52,706 - __main__ - INFO - Starting batch processing (limit: 100)
+2025-07-26 18:12:52,723 - __main__ - INFO - Starting batch processing (limit: 100)
+2025-07-26 18:12:52,782 - __main__ - INFO - Found 1 pending resumes
+2025-07-26 18:12:52,782 - __main__ - INFO - Processing resume 6878ce508fe7f6a7178f5170
+2025-07-26 18:12:53,410 - __main__ - INFO - Found 1 pending resumes
+2025-07-26 18:12:53,410 - __main__ - INFO - Processing resume 6878ce508fe7f6a7178f5170
+2025-07-26 18:12:53,490 - __main__ - INFO - Extracting text from http://localhost:5000/uploads/Asad-jamil_cyberintern_1753535548185_7447.pdf
+2025-07-26 18:12:53,876 - __main__ - INFO - Parsing resume sections for 6878ce508fe7f6a7178f5170
+2025-07-26 18:12:55,273 - __main__ - INFO - Extracting text from http://localhost:5000/uploads/Asad-jamil_cyberintern_1753535548185_7447.pdf
+2025-07-26 18:12:55,409 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-26 18:12:55,488 - db - INFO - Resume 6878ce508fe7f6a7178f5170 updated successfully
+2025-07-26 18:12:55,490 - __main__ - INFO - Generating embedding for 6878ce508fe7f6a7178f5170
+2025-07-26 18:12:55,692 - __main__ - INFO - Parsing resume sections for 6878ce508fe7f6a7178f5170
+2025-07-26 18:12:55,802 - db - INFO - Embedding saved for resume 6878ce508fe7f6a7178f5170
+2025-07-26 18:12:55,879 - __main__ - INFO - Finding job matches for 6878ce508fe7f6a7178f5170
+2025-07-26 18:12:57,217 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-26 18:12:57,295 - db - INFO - Resume 6878ce508fe7f6a7178f5170 updated successfully
+2025-07-26 18:12:57,295 - __main__ - INFO - Generating embedding for 6878ce508fe7f6a7178f5170
+2025-07-26 18:12:57,334 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-26 18:12:57,338 - matcher - INFO - Groq Match Result: After analyzing the resume and job descriptions, I've matched the resume to the most relevant jobs. Here are the top 5 matches:
+
+[
+  {
+    "job_id": "68755a328f2d54260a967998",
+    "reason": "The job title 'Cyber Security' directly matches the candidate's skills in Cybersecurity & Risk Assessment, ISO 27001, OWASP Top 10, and Vulnerability assessment."
+  }
+]
+
+Note: Unfortunately, there are no other jobs that closely match the candidate's skills and experience. The other job descriptions are focused on MERN Stack development and PHP development, which are not relevant to the candidate's skills and experience.
+2025-07-26 18:12:57,338 - matcher - INFO - Matched 1 jobs for resume 6878ce508fe7f6a7178f5170
+2025-07-26 18:12:57,338 - matcher - INFO -  Attempting to save 1 matches for resume 6878ce508fe7f6a7178f5170 and user 6878cd1e4e84bd4d40ad628a
+2025-07-26 18:12:57,413 - db - INFO - Saved 1 matches for resume 6878ce508fe7f6a7178f5170 (user: 6878cd1e4e84bd4d40ad628a)
+2025-07-26 18:12:57,413 - matcher - INFO - Saved 1 matches for resume 6878ce508fe7f6a7178f5170 (user: 6878cd1e4e84bd4d40ad628a)
+2025-07-26 18:12:57,438 - db - INFO - Embedding saved for resume 6878ce508fe7f6a7178f5170
+2025-07-26 18:12:57,450 - __main__ - INFO - Found 1 matches for 6878ce508fe7f6a7178f5170
+2025-07-26 18:12:57,450 - __main__ - ERROR - Error processing resume 6878ce508fe7f6a7178f5170: DatabaseManager.save_matches_with_user() got an unexpected keyword argument 'matches'
+2025-07-26 18:12:57,503 - __main__ - INFO - Finding job matches for 6878ce508fe7f6a7178f5170
+2025-07-26 18:12:57,532 - db - INFO - Resume 6878ce508fe7f6a7178f5170 updated successfully
+2025-07-26 18:12:57,532 - __main__ - INFO - Batch processing complete: 0 processed, 1 failed
+2025-07-26 18:12:57,535 - __main__ - INFO - Batch processing results: {'processed': 0, 'failed': 1, 'total': 1}
+2025-07-26 18:12:57,600 - db - INFO - Database connection closed
+2025-07-26 18:12:57,600 - __main__ - INFO - AI Engine shutdown complete
+2025-07-26 18:12:59,428 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-26 18:12:59,432 - matcher - INFO - Groq Match Result: After analyzing the resume and job descriptions, I've matched the resume to the most relevant jobs. Here are the top 5 matches:
+
+[
+  {
+    "job_id": "68755a328f2d54260a967998",
+    "reason": "The job title 'Cyber Security' directly aligns with the candidate's skills and certifications in Cybersecurity & Risk Assessment, ISO 27001, OWASP Top 10, and Vulnerability assessment."
+  }
+]
+
+Note: The other two jobs, 'MERN Stack Dev' and 'PHP Dev', don't seem to be a good match for the candidate's skills and experience, which are primarily focused on cybersecurity and cloud security.
+2025-07-26 18:12:59,432 - matcher - INFO - Matched 1 jobs for resume 6878ce508fe7f6a7178f5170
+2025-07-26 18:12:59,432 - matcher - INFO -  Attempting to save 1 matches for resume 6878ce508fe7f6a7178f5170 and user 6878cd1e4e84bd4d40ad628a
+2025-07-26 18:12:59,505 - db - INFO - Saved 1 matches for resume 6878ce508fe7f6a7178f5170 (user: 6878cd1e4e84bd4d40ad628a)
+2025-07-26 18:12:59,505 - matcher - INFO - Saved 1 matches for resume 6878ce508fe7f6a7178f5170 (user: 6878cd1e4e84bd4d40ad628a)
+2025-07-26 18:12:59,511 - __main__ - INFO - Found 1 matches for 6878ce508fe7f6a7178f5170
+2025-07-26 18:12:59,511 - __main__ - ERROR - Error processing resume 6878ce508fe7f6a7178f5170: DatabaseManager.save_matches_with_user() got an unexpected keyword argument 'matches'
+2025-07-26 18:12:59,582 - db - INFO - Resume 6878ce508fe7f6a7178f5170 updated successfully
+2025-07-26 18:12:59,584 - __main__ - INFO - Batch processing complete: 0 processed, 1 failed
+2025-07-26 18:12:59,584 - __main__ - INFO - Batch processing results: {'processed': 0, 'failed': 1, 'total': 1}
+2025-07-26 18:12:59,653 - db - INFO - Database connection closed
+2025-07-26 18:12:59,653 - __main__ - INFO - AI Engine shutdown complete
+2025-07-26 18:42:25,514 - __main__ - INFO - Starting batch processing (limit: 100)
+2025-07-26 18:42:25,689 - __main__ - INFO - Found 1 pending resumes
+2025-07-26 18:42:25,689 - __main__ - INFO - Processing resume 6878ce508fe7f6a7178f5170
+2025-07-26 18:42:25,787 - __main__ - INFO - Extracting text from http://localhost:5000/uploads/Muhammad-Asad-Jamil-Resume_(2)_1753537328347_8410.pdf
+2025-07-26 18:42:26,112 - __main__ - INFO - Parsing resume sections for 6878ce508fe7f6a7178f5170
+2025-07-26 18:42:29,789 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-26 18:42:29,871 - db - INFO - Resume 6878ce508fe7f6a7178f5170 updated successfully
+2025-07-26 18:42:29,871 - __main__ - INFO - Generating embedding for 6878ce508fe7f6a7178f5170
+2025-07-26 18:42:29,871 - embedding - ERROR - Error generating resume embedding: sequence item 0: expected str instance, dict found
+2025-07-26 18:42:29,871 - __main__ - INFO - Successfully processed resume 6878ce508fe7f6a7178f5170 in 4.18 seconds
+2025-07-26 18:42:29,871 - __main__ - INFO - Batch processing complete: 1 processed, 0 failed
+2025-07-26 18:42:29,871 - __main__ - INFO - Batch processing results: {'processed': 1, 'failed': 0, 'total': 1}
+2025-07-26 18:42:29,947 - db - INFO - Database connection closed
+2025-07-26 18:42:29,947 - __main__ - INFO - AI Engine shutdown complete
+2025-07-26 22:57:10,007 - __main__ - INFO - Starting batch processing (limit: 100)
+2025-07-26 22:57:10,093 - __main__ - INFO - Found 1 pending resumes
+2025-07-26 22:57:10,093 - __main__ - INFO - Processing resume 6878ce508fe7f6a7178f5170
+2025-07-26 22:57:10,170 - __main__ - INFO - Extracting text from http://localhost:5000/uploads/SST,_Muhammad_Huzaifa_Shoukat_1753552619904_1954.pdf
+2025-07-26 22:57:10,369 - __main__ - INFO - Parsing resume sections for 6878ce508fe7f6a7178f5170
+2025-07-26 22:57:13,779 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-26 22:57:13,878 - db - INFO - Resume 6878ce508fe7f6a7178f5170 updated successfully
+2025-07-26 22:57:13,878 - __main__ - INFO - Generating embedding for 6878ce508fe7f6a7178f5170
+2025-07-26 22:57:13,994 - db - INFO - Embedding saved for resume 6878ce508fe7f6a7178f5170
+2025-07-26 22:57:14,057 - __main__ - INFO - Finding job matches for 6878ce508fe7f6a7178f5170
+2025-07-26 22:57:17,181 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-26 22:57:17,184 - matcher - INFO - Groq Match Result: After analyzing the resume and job postings, I've matched the resume with the most relevant jobs. Here are the top 5 matches:
+
+[
+  {
+    "job_id": "68743d2a24e2e3c6528070ac",
+    "reason": "The job title 'MERN Stack Dev' directly matches the candidate's summary as an 'Aspiring MERN Stack Developer'. The candidate's skills also align with the job requirements, including React.js, Node.js, Express.js, and MongoDB."
+  }
+]
+
+Note: There is only one strong match in this case, as the other job postings don't align with the candidate's skills and experience.
+2025-07-26 22:57:17,184 - matcher - INFO - Matched 1 jobs for resume 6878ce508fe7f6a7178f5170
+2025-07-26 22:57:17,184 - matcher - INFO -  Attempting to save 1 matches for resume 6878ce508fe7f6a7178f5170 and user 6878cd1e4e84bd4d40ad628a
+2025-07-26 22:57:17,250 - db - INFO - Saved 1 matches for resume 6878ce508fe7f6a7178f5170 (user: 6878cd1e4e84bd4d40ad628a)
+2025-07-26 22:57:17,250 - matcher - INFO - Saved 1 matches for resume 6878ce508fe7f6a7178f5170 (user: 6878cd1e4e84bd4d40ad628a)
+2025-07-26 22:57:17,269 - __main__ - INFO - Found 1 matches for 6878ce508fe7f6a7178f5170
+2025-07-26 22:57:17,347 - db - INFO - Saved 1 matches for resume 6878ce508fe7f6a7178f5170 (user: 6878cd1e4e84bd4d40ad628a)
+2025-07-26 22:57:17,351 - __main__ - INFO - Successfully processed resume 6878ce508fe7f6a7178f5170 in 7.26 seconds
+2025-07-26 22:57:17,351 - __main__ - INFO - Batch processing complete: 1 processed, 0 failed
+2025-07-26 22:57:17,354 - __main__ - INFO - Batch processing results: {'processed': 1, 'failed': 0, 'total': 1}
+2025-07-26 22:57:17,433 - db - INFO - Database connection closed
+2025-07-26 22:57:17,433 - __main__ - INFO - AI Engine shutdown complete
+2025-07-27 22:46:27,109 - __main__ - INFO - Starting batch processing (limit: 100)
+2025-07-27 22:46:27,222 - __main__ - INFO - Found 4 pending resumes
+2025-07-27 22:46:27,222 - __main__ - INFO - Processing resume 68783bcf8fe7f6a7178f5156
+2025-07-27 22:46:27,370 - __main__ - INFO - Extracting text from http://localhost:5000/uploads/Muhammad-Asad-Jamil-Resume_(2)_1753600973461_7457.pdf
+2025-07-27 22:46:28,000 - __main__ - INFO - Parsing resume sections for 68783bcf8fe7f6a7178f5156
+2025-07-27 22:46:31,318 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-27 22:46:31,425 - db - INFO - Resume 68783bcf8fe7f6a7178f5156 updated successfully
+2025-07-27 22:46:31,425 - __main__ - INFO - Generating embedding for 68783bcf8fe7f6a7178f5156
+2025-07-27 22:46:31,426 - embedding - ERROR - Error generating resume embedding: sequence item 0: expected str instance, dict found
+2025-07-27 22:46:31,426 - __main__ - INFO - Successfully processed resume 68783bcf8fe7f6a7178f5156 in 4.20 seconds
+2025-07-27 22:46:31,426 - __main__ - INFO - Processing resume 6878ce508fe7f6a7178f5170
+2025-07-27 22:46:31,510 - __main__ - INFO - Extracting text from http://localhost:5000/uploads/SST,_Muhammad_Huzaifa_Shoukat_1753638327839_5973.pdf
+2025-07-27 22:46:31,722 - __main__ - INFO - Parsing resume sections for 6878ce508fe7f6a7178f5170
+2025-07-27 22:46:33,650 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-27 22:46:33,756 - db - INFO - Resume 6878ce508fe7f6a7178f5170 updated successfully
+2025-07-27 22:46:33,757 - __main__ - INFO - Generating embedding for 6878ce508fe7f6a7178f5170
+2025-07-27 22:46:34,193 - db - INFO - Embedding saved for resume 6878ce508fe7f6a7178f5170
+2025-07-27 22:46:34,308 - __main__ - INFO - Finding job matches for 6878ce508fe7f6a7178f5170
+2025-07-27 22:46:36,194 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-27 22:46:36,198 - matcher - INFO - Groq Match Result: After analyzing the resume and job descriptions, I've matched the resume to the most relevant jobs. Here are the top 5 matches:
+
+[
+  {
+    "job_id": "68743d2a24e2e3c6528070ac",
+    "reason": "The job title 'MERN Stack Dev' directly matches the candidate's skillset and summary, which mentions being an 'Aspiring MERN Stack Developer'."
+  }
+]
+
+Note that there is only one strong match, as the other job descriptions don't align with the candidate's skills and experience. The Cyber Security and PHP Dev jobs require different skill sets and expertise, making them less suitable for this candidate.
+2025-07-27 22:46:36,199 - matcher - INFO - Matched 1 jobs for resume 6878ce508fe7f6a7178f5170
+2025-07-27 22:46:36,199 - matcher - INFO -  Attempting to save 1 matches for resume 6878ce508fe7f6a7178f5170 and user 6878cd1e4e84bd4d40ad628a
+2025-07-27 22:46:36,301 - db - INFO - Saved 1 matches for resume 6878ce508fe7f6a7178f5170 (user: 6878cd1e4e84bd4d40ad628a)
+2025-07-27 22:46:36,303 - matcher - INFO - Saved 1 matches for resume 6878ce508fe7f6a7178f5170 (user: 6878cd1e4e84bd4d40ad628a)
+2025-07-27 22:46:36,357 - __main__ - INFO - Found 1 matches for 6878ce508fe7f6a7178f5170
+2025-07-27 22:46:36,459 - db - INFO - Saved 1 matches for resume 6878ce508fe7f6a7178f5170 (user: 6878cd1e4e84bd4d40ad628a)
+2025-07-27 22:46:36,463 - __main__ - INFO - Successfully processed resume 6878ce508fe7f6a7178f5170 in 5.04 seconds
+2025-07-27 22:46:36,463 - __main__ - INFO - Processing resume 6880b3a1e2a163f0c397910d
+2025-07-27 22:46:36,557 - __main__ - INFO - Extracting text from http://localhost:5000/uploads/SST,_Muhammad_Huzaifa_Shoukat_1753600617254_7665.pdf
+2025-07-27 22:46:36,764 - __main__ - INFO - Parsing resume sections for 6880b3a1e2a163f0c397910d
+2025-07-27 22:46:39,733 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-27 22:46:39,808 - db - INFO - Resume 6880b3a1e2a163f0c397910d updated successfully
+2025-07-27 22:46:39,808 - __main__ - INFO - Generating embedding for 6880b3a1e2a163f0c397910d
+2025-07-27 22:46:39,955 - db - INFO - Embedding saved for resume 6880b3a1e2a163f0c397910d
+2025-07-27 22:46:40,022 - __main__ - INFO - Finding job matches for 6880b3a1e2a163f0c397910d
+2025-07-27 22:46:41,702 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-27 22:46:41,706 - matcher - INFO - Groq Match Result: After analyzing the resume and the job listings, I've found the following matches:
+
+[
+  {
+    "job_id": "68743d2a24e2e3c6528070ac",
+    "reason": "The job title 'MERN Stack Dev' directly matches the candidate's skillset and career aspiration mentioned in the summary. The candidate has experience with MERN Stack technologies such as React.js, Node.js, Express.js, and MongoDB."
+  }
+]
+
+The candidate's skills and experience are not a good match for the other two job listings, which are for Cyber Security Engineer and PHP Developer.
+2025-07-27 22:46:41,706 - matcher - INFO - Matched 1 jobs for resume 6880b3a1e2a163f0c397910d
+2025-07-27 22:46:41,707 - matcher - INFO -  Attempting to save 1 matches for resume 6880b3a1e2a163f0c397910d and user 687f3c2b7f7b237cc64bae16
+2025-07-27 22:46:41,796 - db - INFO - Saved 1 matches for resume 6880b3a1e2a163f0c397910d (user: 687f3c2b7f7b237cc64bae16)
+2025-07-27 22:46:41,797 - matcher - INFO - Saved 1 matches for resume 6880b3a1e2a163f0c397910d (user: 687f3c2b7f7b237cc64bae16)
+2025-07-27 22:46:41,803 - __main__ - INFO - Found 1 matches for 6880b3a1e2a163f0c397910d
+2025-07-27 22:46:41,873 - db - INFO - Saved 1 matches for resume 6880b3a1e2a163f0c397910d (user: 687f3c2b7f7b237cc64bae16)
+2025-07-27 22:46:41,878 - __main__ - INFO - Successfully processed resume 6880b3a1e2a163f0c397910d in 5.42 seconds
+2025-07-27 22:46:41,878 - __main__ - INFO - Processing resume 6885d57ae2a163f0c397925e
+2025-07-27 22:46:41,947 - __main__ - INFO - Extracting text from http://localhost:5000/uploads/SST,_Muhammad_Huzaifa_Shoukat_1753614088373_2226.pdf
+2025-07-27 22:46:42,166 - __main__ - INFO - Parsing resume sections for 6885d57ae2a163f0c397925e
+2025-07-27 22:46:44,068 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-27 22:46:44,148 - db - INFO - Resume 6885d57ae2a163f0c397925e updated successfully
+2025-07-27 22:46:44,149 - __main__ - INFO - Generating embedding for 6885d57ae2a163f0c397925e
+2025-07-27 22:46:44,337 - db - INFO - Embedding saved for resume 6885d57ae2a163f0c397925e
+2025-07-27 22:46:44,404 - __main__ - INFO - Finding job matches for 6885d57ae2a163f0c397925e
+2025-07-27 22:46:46,136 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-27 22:46:46,141 - matcher - INFO - Groq Match Result: After analyzing the resume and job descriptions, I've matched the resume to the most relevant jobs. Here are the top 5 matches:
+
+[
+  {
+    "job_id": "68743d2a24e2e3c6528070ac",
+    "reason": "The job title 'MERN Stack Dev' directly matches the candidate's skills and summary, which mentions being an 'Aspiring MERN Stack Developer'."
+  }
+]
+
+Note that there is only one strong match, as the other job descriptions don't align with the candidate's skills and experience. The Cyber Security and PHP Dev jobs require different skill sets and expertise, making them less suitable for this candidate.
+2025-07-27 22:46:46,142 - matcher - INFO - Matched 1 jobs for resume 6885d57ae2a163f0c397925e
+2025-07-27 22:46:46,143 - matcher - INFO -  Attempting to save 1 matches for resume 6885d57ae2a163f0c397925e and user 6885d499b660f5ae9f1ff939
+2025-07-27 22:46:46,214 - db - INFO - Saved 1 matches for resume 6885d57ae2a163f0c397925e (user: 6885d499b660f5ae9f1ff939)
+2025-07-27 22:46:46,214 - matcher - INFO - Saved 1 matches for resume 6885d57ae2a163f0c397925e (user: 6885d499b660f5ae9f1ff939)
+2025-07-27 22:46:46,222 - __main__ - INFO - Found 1 matches for 6885d57ae2a163f0c397925e
+2025-07-27 22:46:46,293 - db - INFO - Saved 1 matches for resume 6885d57ae2a163f0c397925e (user: 6885d499b660f5ae9f1ff939)
+2025-07-27 22:46:46,299 - __main__ - INFO - Successfully processed resume 6885d57ae2a163f0c397925e in 4.42 seconds
+2025-07-27 22:46:46,299 - __main__ - INFO - Batch processing complete: 4 processed, 0 failed
+2025-07-27 22:46:46,300 - __main__ - INFO - Batch processing results: {'processed': 4, 'failed': 0, 'total': 4}
+2025-07-27 22:46:46,379 - db - INFO - Database connection closed
+2025-07-27 22:46:46,379 - __main__ - INFO - AI Engine shutdown complete
+2025-07-27 23:04:00,758 - __main__ - INFO - Starting batch processing (limit: 100)
+2025-07-27 23:04:00,830 - __main__ - INFO - Found 1 pending resumes
+2025-07-27 23:04:00,830 - __main__ - INFO - Processing resume 6878ce508fe7f6a7178f5170
+2025-07-27 23:04:00,911 - __main__ - INFO - Extracting text from http://localhost:5000/uploads/SST,_Muhammad_Huzaifa_Shoukat_1753639421200_9643.pdf
+2025-07-27 23:04:01,316 - __main__ - INFO - Parsing resume sections for 6878ce508fe7f6a7178f5170
+2025-07-27 23:04:05,581 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-27 23:04:05,663 - db - INFO - Resume 6878ce508fe7f6a7178f5170 updated successfully
+2025-07-27 23:04:05,664 - __main__ - INFO - Generating embedding for 6878ce508fe7f6a7178f5170
+2025-07-27 23:04:05,834 - db - INFO - Embedding saved for resume 6878ce508fe7f6a7178f5170
+2025-07-27 23:04:05,911 - __main__ - INFO - Finding job matches for 6878ce508fe7f6a7178f5170
+2025-07-27 23:04:07,757 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-27 23:04:07,762 - matcher - INFO - Groq Match Result: Based on the resume and job descriptions, here are the top 5 job matches:
+
+[
+  {
+    "job_id": "68743d2a24e2e3c6528070ac",
+    "reason": "The job title 'MERN Stack Dev' directly matches the candidate's skills and summary, which mentions being an 'Aspiring MERN Stack Developer'."
+  }
+]
+
+The candidate's skills and experience are not a good match for the other two job postings, which are for Cyber Security Engineer and PHP Developer.
+2025-07-27 23:04:07,763 - matcher - INFO - Matched 1 jobs for resume 6878ce508fe7f6a7178f5170
+2025-07-27 23:04:07,764 - matcher - INFO -  Attempting to save 1 matches for resume 6878ce508fe7f6a7178f5170 and user 6878cd1e4e84bd4d40ad628a
+2025-07-27 23:04:07,836 - db - INFO - Saved 1 matches for resume 6878ce508fe7f6a7178f5170 (user: 6878cd1e4e84bd4d40ad628a)
+2025-07-27 23:04:07,837 - matcher - INFO - Saved 1 matches for resume 6878ce508fe7f6a7178f5170 (user: 6878cd1e4e84bd4d40ad628a)
+2025-07-27 23:04:07,848 - __main__ - INFO - Found 1 matches for 6878ce508fe7f6a7178f5170
+2025-07-27 23:04:07,919 - db - INFO - Saved 1 matches for resume 6878ce508fe7f6a7178f5170 (user: 6878cd1e4e84bd4d40ad628a)
+2025-07-27 23:04:07,924 - __main__ - INFO - Successfully processed resume 6878ce508fe7f6a7178f5170 in 7.09 seconds
+2025-07-27 23:04:07,925 - __main__ - INFO - Batch processing complete: 1 processed, 0 failed
+2025-07-27 23:04:07,925 - __main__ - INFO - Batch processing results: {'processed': 1, 'failed': 0, 'total': 1}
+2025-07-27 23:04:07,993 - db - INFO - Database connection closed
+2025-07-27 23:04:07,993 - __main__ - INFO - AI Engine shutdown complete
+2025-07-27 23:06:14,245 - __main__ - INFO - Starting batch processing (limit: 100)
+2025-07-27 23:06:14,313 - __main__ - INFO - Found 1 pending resumes
+2025-07-27 23:06:14,313 - __main__ - INFO - Processing resume 6885d57ae2a163f0c397925e
+2025-07-27 23:06:14,383 - __main__ - INFO - Extracting text from http://localhost:5000/uploads/SST,_Muhammad_Huzaifa_Shoukat_1753639551559_2787.pdf
+2025-07-27 23:06:14,788 - __main__ - INFO - Parsing resume sections for 6885d57ae2a163f0c397925e
+2025-07-27 23:06:17,493 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-27 23:06:17,577 - db - INFO - Resume 6885d57ae2a163f0c397925e updated successfully
+2025-07-27 23:06:17,578 - __main__ - INFO - Generating embedding for 6885d57ae2a163f0c397925e
+2025-07-27 23:06:17,720 - db - INFO - Embedding saved for resume 6885d57ae2a163f0c397925e
+2025-07-27 23:06:17,785 - __main__ - INFO - Finding job matches for 6885d57ae2a163f0c397925e
+2025-07-27 23:06:19,524 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-27 23:06:19,528 - matcher - INFO - Groq Match Result: After analyzing the resume and the job postings, I've found the following matches:
+
+[
+  {
+    "job_id": "68743d2a24e2e3c6528070ac",
+    "reason": "The job title 'MERN Stack Dev' directly matches the candidate's skills and summary, which mentions being an 'Aspiring MERN Stack Developer'. The candidate has also listed MERN Stack technologies such as React.js, Node.js, Express.js, and MongoDB in their skills section."
+  }
+]
+
+Note: There is only one strong match for this candidate, as the other job postings do not align with their skills and experience.
+2025-07-27 23:06:19,529 - matcher - INFO - Matched 1 jobs for resume 6885d57ae2a163f0c397925e
+2025-07-27 23:06:19,530 - matcher - INFO -  Attempting to save 1 matches for resume 6885d57ae2a163f0c397925e and user 6885d499b660f5ae9f1ff939
+2025-07-27 23:06:19,600 - db - INFO - Saved 1 matches for resume 6885d57ae2a163f0c397925e (user: 6885d499b660f5ae9f1ff939)
+2025-07-27 23:06:19,601 - matcher - INFO - Saved 1 matches for resume 6885d57ae2a163f0c397925e (user: 6885d499b660f5ae9f1ff939)
+2025-07-27 23:06:19,612 - __main__ - INFO - Found 1 matches for 6885d57ae2a163f0c397925e
+2025-07-27 23:06:19,683 - db - INFO - Saved 1 matches for resume 6885d57ae2a163f0c397925e (user: 6885d499b660f5ae9f1ff939)
+2025-07-27 23:06:19,688 - __main__ - INFO - Successfully processed resume 6885d57ae2a163f0c397925e in 5.37 seconds
+2025-07-27 23:06:19,688 - __main__ - INFO - Batch processing complete: 1 processed, 0 failed
+2025-07-27 23:06:19,688 - __main__ - INFO - Batch processing results: {'processed': 1, 'failed': 0, 'total': 1}
+2025-07-27 23:06:19,757 - db - INFO - Database connection closed
+2025-07-27 23:06:19,758 - __main__ - INFO - AI Engine shutdown complete
+2025-07-28 00:18:03,018 - __main__ - INFO - Starting batch processing (limit: 100)
+2025-07-28 00:18:03,089 - __main__ - INFO - Found 1 pending resumes
+2025-07-28 00:18:03,089 - __main__ - INFO - Processing resume 6885d57ae2a163f0c397925e
+2025-07-28 00:18:03,156 - __main__ - INFO - Extracting text from http://localhost:5000/uploads/SST,_Muhammad_Huzaifa_Shoukat_1753643869918_3670.pdf
+2025-07-28 00:18:03,267 - __main__ - INFO - Parsing resume sections for 6885d57ae2a163f0c397925e
+2025-07-28 00:18:07,570 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-28 00:18:07,639 - db - INFO - Resume 6885d57ae2a163f0c397925e updated successfully
+2025-07-28 00:18:07,639 - __main__ - INFO - Generating embedding for 6885d57ae2a163f0c397925e
+2025-07-28 00:18:07,839 - db - INFO - Embedding saved for resume 6885d57ae2a163f0c397925e
+2025-07-28 00:18:07,907 - __main__ - INFO - Finding job matches for 6885d57ae2a163f0c397925e
+2025-07-28 00:18:09,531 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-28 00:18:09,532 - matcher - INFO - Groq Match Result: After analyzing the resume and the job postings, I've found the following matches:
+
+[
+  {
+    "job_id": "68743d2a24e2e3c6528070ac",
+    "reason": "The job title 'MERN Stack Dev' directly matches the candidate's skillset and summary, which mentions being an 'Aspiring MERN Stack Developer'. The candidate has also listed relevant skills such as React.js, Node.js, Express.js, and MongoDB."
+  }
+]
+
+Note: There is only one strong match for this candidate, as the other job postings are not related to the candidate's skills and experience.
+2025-07-28 00:18:09,532 - matcher - INFO - Matched 1 jobs for resume 6885d57ae2a163f0c397925e
+2025-07-28 00:18:09,533 - matcher - INFO -  Attempting to save 1 matches for resume 6885d57ae2a163f0c397925e and user 6885d499b660f5ae9f1ff939
+2025-07-28 00:18:09,600 - db - INFO - Saved 1 matches for resume 6885d57ae2a163f0c397925e (user: 6885d499b660f5ae9f1ff939)
+2025-07-28 00:18:09,600 - matcher - INFO - Saved 1 matches for resume 6885d57ae2a163f0c397925e (user: 6885d499b660f5ae9f1ff939)
+2025-07-28 00:18:09,605 - __main__ - INFO - Found 1 matches for 6885d57ae2a163f0c397925e
+2025-07-28 00:18:09,672 - db - INFO - Saved 1 matches for resume 6885d57ae2a163f0c397925e (user: 6885d499b660f5ae9f1ff939)
+2025-07-28 00:18:09,673 - __main__ - INFO - Successfully processed resume 6885d57ae2a163f0c397925e in 6.58 seconds
+2025-07-28 00:18:09,673 - __main__ - INFO - Batch processing complete: 1 processed, 0 failed
+2025-07-28 00:18:09,673 - __main__ - INFO - Batch processing results: {'processed': 1, 'failed': 0, 'total': 1}
+2025-07-28 00:18:09,737 - db - INFO - Database connection closed
+2025-07-28 00:18:09,737 - __main__ - INFO - AI Engine shutdown complete
+2025-07-28 00:23:09,622 - __main__ - INFO - Starting batch processing (limit: 100)
+2025-07-28 00:23:09,688 - __main__ - INFO - Found 1 pending resumes
+2025-07-28 00:23:09,688 - __main__ - INFO - Processing resume 6885d57ae2a163f0c397925e
+2025-07-28 00:23:09,755 - __main__ - INFO - Extracting text from http://localhost:5000/uploads/Muhammad-Asad-Jamil-Resume_(2)_1753644176572_379.pdf
+2025-07-28 00:23:10,185 - __main__ - INFO - Parsing resume sections for 6885d57ae2a163f0c397925e
+2025-07-28 00:23:14,174 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-28 00:23:14,244 - db - INFO - Resume 6885d57ae2a163f0c397925e updated successfully
+2025-07-28 00:23:14,244 - __main__ - INFO - Generating embedding for 6885d57ae2a163f0c397925e
+2025-07-28 00:23:14,244 - embedding - ERROR - Error generating resume embedding: sequence item 0: expected str instance, dict found
+2025-07-28 00:23:14,245 - __main__ - INFO - Successfully processed resume 6885d57ae2a163f0c397925e in 4.56 seconds
+2025-07-28 00:23:14,245 - __main__ - INFO - Batch processing complete: 1 processed, 0 failed
+2025-07-28 00:23:14,245 - __main__ - INFO - Batch processing results: {'processed': 1, 'failed': 0, 'total': 1}
+2025-07-28 00:23:14,313 - db - INFO - Database connection closed
+2025-07-28 00:23:14,313 - __main__ - INFO - AI Engine shutdown complete
+2025-07-28 00:35:30,952 - __main__ - INFO - Starting batch processing (limit: 100)
+2025-07-28 00:35:31,019 - __main__ - INFO - Found 1 pending resumes
+2025-07-28 00:35:31,019 - __main__ - INFO - Processing resume 68867f77e2a163f0c3979283
+2025-07-28 00:35:31,085 - __main__ - INFO - Extracting text from http://localhost:5000/uploads/Muhammad-Asad-Jamil-Resume_(2)_1753644918727_78.pdf
+2025-07-28 00:35:31,708 - __main__ - INFO - Parsing resume sections for 68867f77e2a163f0c3979283
+2025-07-28 00:35:36,202 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-28 00:35:36,279 - db - INFO - Resume 68867f77e2a163f0c3979283 updated successfully
+2025-07-28 00:35:36,280 - __main__ - INFO - Generating embedding for 68867f77e2a163f0c3979283
+2025-07-28 00:35:36,280 - embedding - ERROR - Error generating resume embedding: sequence item 0: expected str instance, dict found
+2025-07-28 00:35:36,281 - __main__ - INFO - Successfully processed resume 68867f77e2a163f0c3979283 in 5.26 seconds
+2025-07-28 00:35:36,281 - __main__ - INFO - Batch processing complete: 1 processed, 0 failed
+2025-07-28 00:35:36,281 - __main__ - INFO - Batch processing results: {'processed': 1, 'failed': 0, 'total': 1}
+2025-07-28 00:35:36,464 - db - INFO - Database connection closed
+2025-07-28 00:35:36,464 - __main__ - INFO - AI Engine shutdown complete
+2025-07-28 00:47:49,729 - __main__ - INFO - Starting batch processing (limit: 100)
+2025-07-28 00:47:49,794 - __main__ - INFO - Found 1 pending resumes
+2025-07-28 00:47:49,795 - __main__ - INFO - Processing resume 68867f77e2a163f0c3979283
+2025-07-28 00:47:49,860 - __main__ - INFO - Extracting text from http://localhost:5000/uploads/Muhammad-Asad-Jamil-Resume_(2)_1753645661323_5712.pdf
+2025-07-28 00:47:50,180 - __main__ - INFO - Parsing resume sections for 68867f77e2a163f0c3979283
+2025-07-28 00:47:52,469 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-28 00:47:52,542 - db - INFO - Resume 68867f77e2a163f0c3979283 updated successfully
+2025-07-28 00:47:52,542 - __main__ - INFO - Generating embedding for 68867f77e2a163f0c3979283
+2025-07-28 00:47:52,542 - __main__ - ERROR - Error processing resume 68867f77e2a163f0c3979283: 'EmbeddingGenerator' object has no attribute 'generate_resume_embedding'
+2025-07-28 00:47:52,609 - db - INFO - Resume 68867f77e2a163f0c3979283 updated successfully
+2025-07-28 00:47:52,609 - __main__ - INFO - Batch processing complete: 0 processed, 1 failed
+2025-07-28 00:47:52,609 - __main__ - INFO - Batch processing results: {'processed': 0, 'failed': 1, 'total': 1}
+2025-07-28 00:47:52,674 - db - INFO - Database connection closed
+2025-07-28 00:47:52,674 - __main__ - INFO - AI Engine shutdown complete
+2025-07-28 00:57:22,702 - __main__ - INFO - Starting batch processing (limit: 100)
+2025-07-28 00:57:22,776 - __main__ - INFO - Found 1 pending resumes
+2025-07-28 00:57:22,777 - __main__ - INFO - Processing resume 68867f77e2a163f0c3979283
+2025-07-28 00:57:23,421 - __main__ - INFO - Extracting text from http://localhost:5000/uploads/Muhammad-Asad-Jamil-Resume_(2)_1753646225565_1192.pdf
+2025-07-28 00:57:24,057 - __main__ - INFO - Parsing resume sections for 68867f77e2a163f0c3979283
+2025-07-28 00:57:26,056 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-28 00:57:26,137 - db - INFO - Resume 68867f77e2a163f0c3979283 updated successfully
+2025-07-28 00:57:26,137 - __main__ - INFO - Generating embedding for 68867f77e2a163f0c3979283
+2025-07-28 00:57:26,430 - db - INFO - Embedding saved for resume 68867f77e2a163f0c3979283
+2025-07-28 00:57:26,497 - __main__ - INFO - Generating embeddings for 1 new jobs...
+2025-07-28 00:57:26,497 - embedding - ERROR - Error generating job embedding: 'str' object has no attribute 'get'
+2025-07-28 00:57:26,565 - db - INFO - Embedding saved for job 68867e6e5a83c82f862ab764
+2025-07-28 00:57:26,565 - __main__ - INFO - Finding job matches for 68867f77e2a163f0c3979283
+2025-07-28 00:57:28,824 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-28 00:57:28,828 - matcher - INFO - Groq Match Result: After analyzing the resume and the job postings, I've identified the top 5 matches. Here are the results:
+
+[
+  {
+    "job_id": "68743d2a24e2e3c6528070ac",
+    "reason": "The candidate has experience with web technologies (HTML, CSS, JavaScript) and has built projects using Django and Flask, which are relevant to the MERN Stack. Although the candidate's focus is on AI and intelligent systems, their web development skills make them a good fit for this role."
+  },
+  {
+    "job_id": None,
+    "reason": "Although there isn't a perfect match, the candidate's experience with AI and machine learning (Scikit-learn, TensorFlow, HuggingFace) could be valuable in a Cyber Security role. Their project, 'Spam Email Finder', demonstrates their ability to apply AI to security-related problems."
+  },
+  {
+    "job_id": None,
+    "reason": "The candidate doesn't have direct experience with PHP, but their proficiency in Python and web development (Django, Flask) could be transferable to a PHP development role. However, this match is not as strong as the others."
+  },
+  {
+    "job_id": None,
+    "reason": "The candidate's AI and machine learning skills could be valuable in a custom project, even if it's not a direct match. Their experience with cloud deployment (DigitalOcean) and REST APIs could also be beneficial."
+  },
+  {
+    "job_id": None,
+    "reason": "The candidate's project, 'FairHireQuest – AI Job Portal', demonstrates their ability to design and develop complex systems. Although it's not a direct match, their skills could be valuable in a custom project or a role that requires innovative problem-solving."
+  }
+]
+
+Note that the top match is the MERN Stack Dev job, as the candidate has relevant web development skills. The other matches are not as strong, but the candidate's AI and machine learning skills could be valuable in various roles.
+2025-07-28 00:57:28,831 - matcher - INFO - Matched 1 jobs for resume 68867f77e2a163f0c3979283
+2025-07-28 00:57:28,831 - matcher - INFO -  Attempting to save 1 matches for resume 68867f77e2a163f0c3979283 and user 68867f4d5a83c82f862abdb2
+2025-07-28 00:57:28,904 - db - INFO - Saved 1 matches for resume 68867f77e2a163f0c3979283 (user: 68867f4d5a83c82f862abdb2)
+2025-07-28 00:57:28,905 - matcher - INFO - Saved 1 matches for resume 68867f77e2a163f0c3979283 (user: 68867f4d5a83c82f862abdb2)
+2025-07-28 00:57:28,916 - __main__ - INFO - Found 1 matches for 68867f77e2a163f0c3979283
+2025-07-28 00:57:28,988 - db - INFO - Saved 1 matches for resume 68867f77e2a163f0c3979283 (user: 68867f4d5a83c82f862abdb2)
+2025-07-28 00:57:28,994 - __main__ - INFO - Successfully processed resume 68867f77e2a163f0c3979283 in 6.22 seconds
+2025-07-28 00:57:28,995 - __main__ - INFO - Batch processing complete: 1 processed, 0 failed
+2025-07-28 00:57:28,995 - __main__ - INFO - Batch processing results: {'processed': 1, 'failed': 0, 'total': 1}
+2025-07-28 00:57:29,062 - db - INFO - Database connection closed
+2025-07-28 00:57:29,063 - __main__ - INFO - AI Engine shutdown complete
+2025-07-28 01:17:27,068 - __main__ - INFO - Starting batch processing (limit: 100)
+2025-07-28 01:17:27,136 - __main__ - INFO - Found 1 pending resumes
+2025-07-28 01:17:27,136 - __main__ - INFO - Processing resume 68867f77e2a163f0c3979283
+2025-07-28 01:17:27,202 - __main__ - INFO - Extracting text from http://localhost:5000/uploads/Muhammad-Asad-Jamil-Resume_(2)_1753647428942_8537.pdf
+2025-07-28 01:17:28,281 - __main__ - INFO - Parsing resume sections for 68867f77e2a163f0c3979283
+2025-07-28 01:17:35,927 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-28 01:17:36,002 - db - INFO - Resume 68867f77e2a163f0c3979283 updated successfully
+2025-07-28 01:17:36,003 - __main__ - INFO - Generating embedding for 68867f77e2a163f0c3979283
+2025-07-28 01:17:36,344 - db - INFO - Embedding saved for resume 68867f77e2a163f0c3979283
+2025-07-28 01:17:36,408 - __main__ - INFO - Finding job matches for 68867f77e2a163f0c3979283
+2025-07-28 01:17:38,222 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-28 01:17:38,225 - matcher - INFO - Groq Match Result: After analyzing the resume and the job postings, I've found no direct matches. However, I can suggest some potential matches based on the skills and experience mentioned in the resume. Here are the top 5 matches:
+
+[
+  {
+    "job_id": null,
+    "reason": "Although there's no direct match, the candidate's skills in Python, AI, and cloud deployment could be valuable in a Cyber Security role, especially with some training or adaptation."
+  }
+]
+
+Note that the candidate's skills and experience don't directly align with the provided job postings. The Cyber Security job is the closest match, but it would require some additional training or adaptation. The PHP Dev job doesn't match the candidate's skills and experience.
+
+If you'd like to expand the job search or provide more job postings, I can try to find a better match for the candidate.
+2025-07-28 01:17:38,241 - matcher - INFO - Matched 0 jobs for resume 68867f77e2a163f0c3979283
+2025-07-28 01:17:38,242 - matcher - INFO -  Attempting to save 0 matches for resume 68867f77e2a163f0c3979283 and user 68867f4d5a83c82f862abdb2
+2025-07-28 01:17:38,317 - db - INFO - Saved 0 matches for resume 68867f77e2a163f0c3979283 (user: 68867f4d5a83c82f862abdb2)
+2025-07-28 01:17:38,318 - matcher - INFO - Saved 0 matches for resume 68867f77e2a163f0c3979283 (user: 68867f4d5a83c82f862abdb2)
+2025-07-28 01:17:38,321 - __main__ - INFO - Successfully processed resume 68867f77e2a163f0c3979283 in 11.19 seconds
+2025-07-28 01:17:38,321 - __main__ - INFO - Batch processing complete: 1 processed, 0 failed
+2025-07-28 01:17:38,322 - __main__ - INFO - Batch processing results: {'processed': 1, 'failed': 0, 'total': 1}
+2025-07-28 01:17:38,388 - db - INFO - Database connection closed
+2025-07-28 01:17:38,389 - __main__ - INFO - AI Engine shutdown complete
+2025-07-28 21:48:11,207 - __main__ - INFO - Starting batch processing (limit: 100)
+2025-07-28 21:48:11,288 - __main__ - INFO - Found 1 pending resumes
+2025-07-28 21:48:11,288 - __main__ - INFO - Processing resume 68867f77e2a163f0c3979283
+2025-07-28 21:48:11,352 - __main__ - INFO - Extracting text from http://localhost:5000/uploads/SST,_Muhammad_Huzaifa_Shoukat_1753721230332_9951.pdf
+2025-07-28 21:48:11,591 - __main__ - INFO - Parsing resume sections for 68867f77e2a163f0c3979283
+2025-07-28 21:48:13,163 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-28 21:48:13,251 - db - INFO - Resume 68867f77e2a163f0c3979283 updated successfully
+2025-07-28 21:48:13,251 - __main__ - INFO - Generating embedding for 68867f77e2a163f0c3979283
+2025-07-28 21:48:13,701 - db - INFO - Embedding saved for resume 68867f77e2a163f0c3979283
+2025-07-28 21:48:13,774 - __main__ - INFO - Finding job matches for 68867f77e2a163f0c3979283
+2025-07-28 21:48:15,324 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-28 21:48:15,330 - matcher - INFO - Groq Match Result: After analyzing the resume and the job listings, I've found the following matches:
+
+[
+  {
+    "job_id": null,
+    "reason": "No direct match found. The candidate's skills and experience are more focused on AI, machine learning, and software development, whereas the job listing is for a Cyber Security Engineer. However, the candidate's skills in AWS Cloud Architecting and experience with cloud platforms like DigitalOcean and Firebase could be relevant to a cyber security role."
+  }
+]
+
+Unfortunately, there is no direct match for the provided job listing. The candidate's skills and experience are more focused on AI, machine learning, and software development, whereas the job listing is for a Cyber Security Engineer. However, I've included a reason why the candidate's skills could be relevant to a cyber security role.
+
+If you provide more job listings, I can try to find a better match for the candidate.
+2025-07-28 21:48:15,460 - matcher - INFO - Matched 0 jobs for resume 68867f77e2a163f0c3979283
+2025-07-28 21:48:15,460 - matcher - INFO -  Attempting to save 0 matches for resume 68867f77e2a163f0c3979283 and user 68867f4d5a83c82f862abdb2
+2025-07-28 21:48:15,537 - db - INFO - Saved 0 matches for resume 68867f77e2a163f0c3979283 (user: 68867f4d5a83c82f862abdb2)
+2025-07-28 21:48:15,537 - matcher - INFO - Saved 0 matches for resume 68867f77e2a163f0c3979283 (user: 68867f4d5a83c82f862abdb2)
+2025-07-28 21:48:15,537 - __main__ - INFO - Successfully processed resume 68867f77e2a163f0c3979283 in 4.25 seconds
+2025-07-28 21:48:15,545 - __main__ - INFO - Batch processing complete: 1 processed, 0 failed
+2025-07-28 21:48:15,546 - __main__ - INFO - Batch processing results: {'processed': 1, 'failed': 0, 'total': 1}
+2025-07-28 21:48:15,613 - db - INFO - Database connection closed
+2025-07-28 21:48:15,618 - __main__ - INFO - AI Engine shutdown complete
+2025-07-28 21:48:27,288 - __main__ - INFO - Starting batch processing (limit: 100)
+2025-07-28 21:48:27,369 - __main__ - INFO - Found 1 pending resumes
+2025-07-28 21:48:27,369 - __main__ - INFO - Processing resume 68867f77e2a163f0c3979283
+2025-07-28 21:48:27,434 - __main__ - INFO - Extracting text from http://localhost:5000/uploads/SST,_Muhammad_Huzaifa_Shoukat_1753721295708_8998.pdf
+2025-07-28 21:48:27,658 - __main__ - INFO - Parsing resume sections for 68867f77e2a163f0c3979283
+2025-07-28 21:48:28,700 - __main__ - INFO - Starting batch processing (limit: 100)
+2025-07-28 21:48:28,780 - __main__ - INFO - Found 1 pending resumes
+2025-07-28 21:48:28,780 - __main__ - INFO - Processing resume 68867f77e2a163f0c3979283
+2025-07-28 21:48:28,853 - __main__ - INFO - Extracting text from http://localhost:5000/uploads/SST,_Muhammad_Huzaifa_Shoukat_1753721295708_8998.pdf
+2025-07-28 21:48:28,994 - __main__ - INFO - Parsing resume sections for 68867f77e2a163f0c3979283
+2025-07-28 21:48:29,140 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-28 21:48:29,231 - db - INFO - Resume 68867f77e2a163f0c3979283 updated successfully
+2025-07-28 21:48:29,231 - __main__ - INFO - Generating embedding for 68867f77e2a163f0c3979283
+2025-07-28 21:48:30,081 - db - INFO - Embedding saved for resume 68867f77e2a163f0c3979283
+2025-07-28 21:48:30,151 - __main__ - INFO - Finding job matches for 68867f77e2a163f0c3979283
+2025-07-28 21:48:30,705 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-28 21:48:30,794 - db - INFO - Resume 68867f77e2a163f0c3979283 updated successfully
+2025-07-28 21:48:30,794 - __main__ - INFO - Generating embedding for 68867f77e2a163f0c3979283
+2025-07-28 21:48:31,004 - db - INFO - Embedding saved for resume 68867f77e2a163f0c3979283
+2025-07-28 21:48:31,088 - __main__ - INFO - Finding job matches for 68867f77e2a163f0c3979283
+2025-07-28 21:48:31,395 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-28 21:48:31,397 - matcher - INFO - Groq Match Result: After analyzing the resume and the job listings, I'm happy to provide the following matches:
+
+[
+  {
+    "job_id": null,
+    "reason": "No direct match found. However, the candidate's skills in MERN Stack development and experience in building web applications make them a potential fit for other web development or software engineering roles."
+  }
+]
+
+Unfortunately, there is no direct match for the provided job listing, which is specifically looking for a Cyber Security Engineer. The candidate's skills and experience are more focused on web development, particularly in the MERN Stack. If there were more job listings available, I would be happy to provide more matches.
+2025-07-28 21:48:31,406 - matcher - INFO - Matched 0 jobs for resume 68867f77e2a163f0c3979283
+2025-07-28 21:48:31,406 - matcher - INFO -  Attempting to save 0 matches for resume 68867f77e2a163f0c3979283 and user 68867f4d5a83c82f862abdb2
+2025-07-28 21:48:31,483 - db - INFO - Saved 0 matches for resume 68867f77e2a163f0c3979283 (user: 68867f4d5a83c82f862abdb2)
+2025-07-28 21:48:31,483 - matcher - INFO - Saved 0 matches for resume 68867f77e2a163f0c3979283 (user: 68867f4d5a83c82f862abdb2)
+2025-07-28 21:48:31,486 - __main__ - INFO - Successfully processed resume 68867f77e2a163f0c3979283 in 4.12 seconds
+2025-07-28 21:48:31,486 - __main__ - INFO - Batch processing complete: 1 processed, 0 failed
+2025-07-28 21:48:31,486 - __main__ - INFO - Batch processing results: {'processed': 1, 'failed': 0, 'total': 1}
+2025-07-28 21:48:31,555 - db - INFO - Database connection closed
+2025-07-28 21:48:31,555 - __main__ - INFO - AI Engine shutdown complete
+2025-07-28 21:48:33,001 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-28 21:48:33,001 - matcher - INFO - Groq Match Result: After analyzing the resume and the job listings, I found that none of the job listings match the skills and experience of the candidate. The candidate has a strong background in MERN Stack development, but the only job listing available is for a Cyber Security Engineer.
+
+However, I can suggest that the candidate may be interested in exploring other job opportunities that align with their skills and experience. Here is a list of potential job matches that are not available in the provided job listings:
+
+[
+  {
+    "job_id": "Not Available",
+    "reason": "The candidate's skills in MERN Stack development, particularly in React.js, Node.js, and MongoDB, make them a strong fit for a Junior MERN Stack Developer role."
+  },
+  {
+    "job_id": "Not Available",
+    "reason": "The candidate's experience in building dynamic and responsive web applications, as well as their knowledge of HTML5, CSS3, and Bootstrap, make them a good fit for a Front-end Developer role."
+  },
+  {
+    "job_id": "Not Available",
+    "reason": "The candidate's passion for building web applications and their skills in JavaScript and React.js make them a strong candidate for a Web Developer role."
+  },
+  {
+    "job_id": "Not Available",
+    "reason": "The candidate's experience in building a full-stack project, Fair Hire Quest, demonstrates their ability to work on complex projects and makes them a good fit for a Full-stack Developer role."
+  },
+  {
+    "job_id": "Not Available",
+    "reason": "The candidate's skills in MongoDB and Mongoose make them a strong candidate for a Database Developer role, particularly in a company that uses MERN Stack technology."
+  }
+]
+
+Note that these job matches are hypothetical and not based on actual job listings.
+2025-07-28 21:48:33,017 - matcher - INFO - Matched 0 jobs for resume 68867f77e2a163f0c3979283
+2025-07-28 21:48:33,018 - matcher - INFO -  Attempting to save 0 matches for resume 68867f77e2a163f0c3979283 and user 68867f4d5a83c82f862abdb2
+2025-07-28 21:48:33,086 - db - INFO - Saved 0 matches for resume 68867f77e2a163f0c3979283 (user: 68867f4d5a83c82f862abdb2)
+2025-07-28 21:48:33,086 - matcher - INFO - Saved 0 matches for resume 68867f77e2a163f0c3979283 (user: 68867f4d5a83c82f862abdb2)
+2025-07-28 21:48:33,086 - __main__ - INFO - Successfully processed resume 68867f77e2a163f0c3979283 in 4.31 seconds
+2025-07-28 21:48:33,096 - __main__ - INFO - Batch processing complete: 1 processed, 0 failed
+2025-07-28 21:48:33,096 - __main__ - INFO - Batch processing results: {'processed': 1, 'failed': 0, 'total': 1}
+2025-07-28 21:48:33,161 - db - INFO - Database connection closed
+2025-07-28 21:48:33,161 - __main__ - INFO - AI Engine shutdown complete
+2025-07-29 13:06:13,250 - __main__ - INFO - Starting batch processing (limit: 100)
+2025-07-29 13:06:13,250 - __main__ - INFO - Starting batch processing (limit: 100)
+2025-07-29 13:06:13,250 - __main__ - INFO - Starting batch processing (limit: 100)
+2025-07-29 13:06:13,805 - __main__ - INFO - Found 1 pending resumes
+2025-07-29 13:06:13,805 - __main__ - INFO - Processing resume 6878ce508fe7f6a7178f5170
+2025-07-29 13:06:14,061 - __main__ - INFO - Found 1 pending resumes
+2025-07-29 13:06:14,061 - __main__ - INFO - Processing resume 6878ce508fe7f6a7178f5170
+2025-07-29 13:06:16,229 - __main__ - INFO - Found 1 pending resumes
+2025-07-29 13:06:16,229 - __main__ - INFO - Processing resume 6878ce508fe7f6a7178f5170
+2025-07-29 13:06:17,299 - __main__ - INFO - Found 1 pending resumes
+2025-07-29 13:06:17,299 - __main__ - INFO - Processing resume 6878ce508fe7f6a7178f5170
+2025-07-29 13:06:19,576 - __main__ - INFO - Extracting text from http://localhost:5000/uploads/SST,_Muhammad_Huzaifa_Shoukat_1753776348563_7634.pdf
+2025-07-29 13:06:19,661 - __main__ - INFO - Parsing resume sections for 6878ce508fe7f6a7178f5170
+2025-07-29 13:06:19,892 - __main__ - INFO - Extracting text from http://localhost:5000/uploads/SST,_Muhammad_Huzaifa_Shoukat_1753776348563_7634.pdf
+2025-07-29 13:06:19,955 - __main__ - INFO - Parsing resume sections for 6878ce508fe7f6a7178f5170
+2025-07-29 13:06:20,075 - __main__ - INFO - Extracting text from http://localhost:5000/uploads/SST,_Muhammad_Huzaifa_Shoukat_1753776348563_7634.pdf
+2025-07-29 13:06:20,154 - __main__ - INFO - Parsing resume sections for 6878ce508fe7f6a7178f5170
+2025-07-29 13:06:20,259 - __main__ - INFO - Extracting text from http://localhost:5000/uploads/SST,_Muhammad_Huzaifa_Shoukat_1753776348563_7634.pdf
+2025-07-29 13:06:20,316 - __main__ - INFO - Parsing resume sections for 6878ce508fe7f6a7178f5170
+2025-07-29 13:06:22,520 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-29 13:06:22,810 - db - INFO - Resume 6878ce508fe7f6a7178f5170 updated successfully
+2025-07-29 13:06:22,810 - __main__ - INFO - Generating embedding for 6878ce508fe7f6a7178f5170
+2025-07-29 13:06:23,449 - db - INFO - Embedding saved for resume 6878ce508fe7f6a7178f5170
+2025-07-29 13:06:23,552 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-29 13:06:23,589 - __main__ - INFO - Generating embeddings for 1 new jobs...
+2025-07-29 13:06:23,590 - embedding - ERROR - Error generating job embedding: 'str' object has no attribute 'get'
+2025-07-29 13:06:23,688 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-29 13:06:23,948 - db - INFO - Embedding saved for job 688855686c3e85235f8ddbf0
+2025-07-29 13:06:23,948 - __main__ - INFO - Finding job matches for 6878ce508fe7f6a7178f5170
+2025-07-29 13:06:23,986 - db - INFO - Resume 6878ce508fe7f6a7178f5170 updated successfully
+2025-07-29 13:06:23,986 - __main__ - INFO - Generating embedding for 6878ce508fe7f6a7178f5170
+2025-07-29 13:06:24,167 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-29 13:06:24,486 - db - INFO - Resume 6878ce508fe7f6a7178f5170 updated successfully
+2025-07-29 13:06:24,486 - __main__ - INFO - Generating embedding for 6878ce508fe7f6a7178f5170
+2025-07-29 13:06:25,571 - db - INFO - Embedding saved for resume 6878ce508fe7f6a7178f5170
+2025-07-29 13:06:25,644 - matcher - WARNING - No similar jobs found for resume embedding
+2025-07-29 13:06:25,676 - __main__ - INFO - Successfully processed resume 6878ce508fe7f6a7178f5170 in 11.87 seconds
+2025-07-29 13:06:25,676 - __main__ - INFO - Batch processing complete: 1 processed, 0 failed
+2025-07-29 13:06:25,689 - __main__ - INFO - Batch processing results: {'processed': 1, 'failed': 0, 'total': 1}
+2025-07-29 13:06:25,772 - db - INFO - Resume 6878ce508fe7f6a7178f5170 updated successfully
+2025-07-29 13:06:25,772 - __main__ - INFO - Generating embedding for 6878ce508fe7f6a7178f5170
+2025-07-29 13:06:26,556 - __main__ - INFO - Finding job matches for 6878ce508fe7f6a7178f5170
+2025-07-29 13:06:26,572 - db - INFO - Embedding saved for resume 6878ce508fe7f6a7178f5170
+2025-07-29 13:06:26,682 - db - INFO - Database connection closed
+2025-07-29 13:06:26,682 - __main__ - INFO - AI Engine shutdown complete
+2025-07-29 13:06:27,942 - __main__ - INFO - Finding job matches for 6878ce508fe7f6a7178f5170
+2025-07-29 13:06:28,091 - db - INFO - Embedding saved for resume 6878ce508fe7f6a7178f5170
+2025-07-29 13:06:29,674 - matcher - WARNING - No similar jobs found for resume embedding
+2025-07-29 13:06:29,677 - __main__ - INFO - Successfully processed resume 6878ce508fe7f6a7178f5170 in 12.38 seconds
+2025-07-29 13:06:29,677 - __main__ - INFO - Batch processing complete: 1 processed, 0 failed
+2025-07-29 13:06:29,677 - __main__ - INFO - Batch processing results: {'processed': 1, 'failed': 0, 'total': 1}
+2025-07-29 13:06:29,841 - __main__ - INFO - Finding job matches for 6878ce508fe7f6a7178f5170
+2025-07-29 13:06:31,724 - matcher - WARNING - No similar jobs found for resume embedding
+2025-07-29 13:06:31,724 - __main__ - INFO - Successfully processed resume 6878ce508fe7f6a7178f5170 in 17.66 seconds
+2025-07-29 13:06:31,724 - __main__ - INFO - Batch processing complete: 1 processed, 0 failed
+2025-07-29 13:06:31,724 - __main__ - INFO - Batch processing results: {'processed': 1, 'failed': 0, 'total': 1}
+2025-07-29 13:06:31,736 - db - INFO - Database connection closed
+2025-07-29 13:06:31,736 - __main__ - INFO - AI Engine shutdown complete
+2025-07-29 13:06:34,032 - db - INFO - Database connection closed
+2025-07-29 13:06:34,032 - __main__ - INFO - AI Engine shutdown complete
+2025-07-29 13:06:34,457 - matcher - WARNING - No similar jobs found for resume embedding
+2025-07-29 13:06:34,470 - __main__ - INFO - Successfully processed resume 6878ce508fe7f6a7178f5170 in 18.24 seconds
+2025-07-29 13:06:34,470 - __main__ - INFO - Batch processing complete: 1 processed, 0 failed
+2025-07-29 13:06:34,470 - __main__ - INFO - Batch processing results: {'processed': 1, 'failed': 0, 'total': 1}
+2025-07-29 13:06:37,736 - db - INFO - Database connection closed
+2025-07-29 13:06:37,736 - __main__ - INFO - AI Engine shutdown complete
+2025-07-29 13:12:08,097 - __main__ - INFO - Starting batch processing (limit: 100)
+2025-07-29 13:12:08,189 - __main__ - INFO - Found 1 pending resumes
+2025-07-29 13:12:08,189 - __main__ - INFO - Processing resume 6888824fe2a163f0c39792a4
+2025-07-29 13:12:08,343 - __main__ - INFO - Extracting text from http://localhost:5000/uploads/SST,_Muhammad_Huzaifa_Shoukat_1753776719026_7888.pdf
+2025-07-29 13:12:08,406 - __main__ - INFO - Parsing resume sections for 6888824fe2a163f0c39792a4
+2025-07-29 13:12:10,781 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-29 13:12:10,896 - db - INFO - Resume 6888824fe2a163f0c39792a4 updated successfully
+2025-07-29 13:12:10,896 - __main__ - INFO - Generating embedding for 6888824fe2a163f0c39792a4
+2025-07-29 13:12:11,059 - db - INFO - Embedding saved for resume 6888824fe2a163f0c39792a4
+2025-07-29 13:12:11,147 - __main__ - INFO - Finding job matches for 6888824fe2a163f0c39792a4
+2025-07-29 13:12:11,386 - matcher - WARNING - No similar jobs found for resume embedding
+2025-07-29 13:12:11,406 - __main__ - INFO - Successfully processed resume 6888824fe2a163f0c39792a4 in 3.22 seconds
+2025-07-29 13:12:11,406 - __main__ - INFO - Batch processing complete: 1 processed, 0 failed
+2025-07-29 13:12:11,408 - __main__ - INFO - Batch processing results: {'processed': 1, 'failed': 0, 'total': 1}
+2025-07-29 13:12:11,507 - db - INFO - Database connection closed
+2025-07-29 13:12:11,507 - __main__ - INFO - AI Engine shutdown complete
+2025-07-29 13:13:13,832 - __main__ - INFO - Starting batch processing (limit: 100)
+2025-07-29 13:13:13,932 - __main__ - INFO - Found 1 pending resumes
+2025-07-29 13:13:13,932 - __main__ - INFO - Processing resume 6888824fe2a163f0c39792a4
+2025-07-29 13:13:14,035 - __main__ - INFO - Extracting text from http://localhost:5000/uploads/SST,_Muhammad_Huzaifa_Shoukat_1753776784397_253.pdf
+2025-07-29 13:13:14,130 - __main__ - INFO - Parsing resume sections for 6888824fe2a163f0c39792a4
+2025-07-29 13:13:14,547 - __main__ - INFO - Starting batch processing (limit: 100)
+2025-07-29 13:13:14,662 - __main__ - INFO - Found 1 pending resumes
+2025-07-29 13:13:14,662 - __main__ - INFO - Processing resume 6888824fe2a163f0c39792a4
+2025-07-29 13:13:14,778 - __main__ - INFO - Extracting text from http://localhost:5000/uploads/SST,_Muhammad_Huzaifa_Shoukat_1753776784397_253.pdf
+2025-07-29 13:13:14,854 - __main__ - INFO - Parsing resume sections for 6888824fe2a163f0c39792a4
+2025-07-29 13:13:16,645 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-29 13:13:16,728 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-29 13:13:16,758 - db - INFO - Resume 6888824fe2a163f0c39792a4 updated successfully
+2025-07-29 13:13:16,758 - __main__ - INFO - Generating embedding for 6888824fe2a163f0c39792a4
+2025-07-29 13:13:16,848 - db - INFO - Resume 6888824fe2a163f0c39792a4 updated successfully
+2025-07-29 13:13:16,848 - __main__ - INFO - Generating embedding for 6888824fe2a163f0c39792a4
+2025-07-29 13:13:17,033 - db - INFO - Embedding saved for resume 6888824fe2a163f0c39792a4
+2025-07-29 13:13:17,128 - __main__ - INFO - Finding job matches for 6888824fe2a163f0c39792a4
+2025-07-29 13:13:17,128 - __main__ - INFO - Finding job matches for 6888824fe2a163f0c39792a4
+2025-07-29 13:13:17,334 - matcher - WARNING - No similar jobs found for resume embedding
+2025-07-29 13:13:17,350 - __main__ - INFO - Successfully processed resume 6888824fe2a163f0c39792a4 in 2.69 seconds
+2025-07-29 13:13:17,350 - __main__ - INFO - Batch processing complete: 1 processed, 0 failed
+2025-07-29 13:13:17,350 - __main__ - INFO - Batch processing results: {'processed': 1, 'failed': 0, 'total': 1}
+2025-07-29 13:13:17,356 - matcher - WARNING - No similar jobs found for resume embedding
+2025-07-29 13:13:17,356 - __main__ - INFO - Successfully processed resume 6888824fe2a163f0c39792a4 in 3.42 seconds
+2025-07-29 13:13:17,356 - __main__ - INFO - Batch processing complete: 1 processed, 0 failed
+2025-07-29 13:13:17,356 - __main__ - INFO - Batch processing results: {'processed': 1, 'failed': 0, 'total': 1}
+2025-07-29 13:13:17,429 - db - INFO - Database connection closed
+2025-07-29 13:13:17,429 - __main__ - INFO - AI Engine shutdown complete
+2025-07-29 13:13:17,445 - db - INFO - Database connection closed
+2025-07-29 13:13:17,445 - __main__ - INFO - AI Engine shutdown complete
+2025-07-29 13:20:25,811 - __main__ - INFO - Starting batch processing (limit: 100)
+2025-07-29 13:20:25,938 - __main__ - INFO - Found 1 pending resumes
+2025-07-29 13:20:25,938 - __main__ - INFO - Processing resume 6888824fe2a163f0c39792a4
+2025-07-29 13:20:26,144 - __main__ - INFO - Extracting text from http://localhost:5000/uploads/SST,_Muhammad_Huzaifa_Shoukat_1753777216709_4778.pdf
+2025-07-29 13:20:26,207 - __main__ - INFO - Parsing resume sections for 6888824fe2a163f0c39792a4
+2025-07-29 13:20:28,982 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-29 13:20:29,108 - db - INFO - Resume 6888824fe2a163f0c39792a4 updated successfully
+2025-07-29 13:20:29,108 - __main__ - INFO - Generating embedding for 6888824fe2a163f0c39792a4
+2025-07-29 13:20:29,468 - db - INFO - Embedding saved for resume 6888824fe2a163f0c39792a4
+2025-07-29 13:20:29,561 - __main__ - INFO - Finding job matches for 6888824fe2a163f0c39792a4
+2025-07-29 13:20:29,893 - matcher - WARNING - No similar jobs found for resume embedding
+2025-07-29 13:20:29,893 - __main__ - INFO - Successfully processed resume 6888824fe2a163f0c39792a4 in 3.96 seconds
+2025-07-29 13:20:29,893 - __main__ - INFO - Batch processing complete: 1 processed, 0 failed
+2025-07-29 13:20:29,893 - __main__ - INFO - Batch processing results: {'processed': 1, 'failed': 0, 'total': 1}
+2025-07-29 13:20:30,032 - db - INFO - Database connection closed
+2025-07-29 13:20:30,032 - __main__ - INFO - AI Engine shutdown complete
