@@ -546,3 +546,53 @@ Since there are no job openings that directly match the candidate's skills and e
 2025-07-17 14:30:44,144 - __main__ - INFO - Batch processing results: {'processed': 0, 'failed': 0}
 2025-07-17 14:30:44,209 - db - INFO - Database connection closed
 2025-07-17 14:30:44,209 - __main__ - INFO - AI Engine shutdown complete
+2025-08-11 01:57:26,323 - __main__ - INFO - Processing job embeddings (limit: 100)
+2025-08-11 01:57:26,389 - __main__ - INFO - Job processing complete: 0 processed, 0 failed
+2025-08-11 01:57:26,389 - __main__ - INFO - Job processing results: {'processed': 0, 'failed': 0, 'total': 5}
+2025-08-11 01:57:26,454 - db - INFO - Database connection closed
+2025-08-11 01:57:26,454 - __main__ - INFO - AI Engine shutdown complete
+2025-08-11 02:02:11,808 - __main__ - INFO - Processing job embeddings (limit: 100)
+2025-08-11 02:02:11,872 - __main__ - INFO - Job processing complete: 0 processed, 0 failed
+2025-08-11 02:02:11,873 - __main__ - INFO - Job processing results: {'processed': 0, 'failed': 0, 'total': 5}
+2025-08-11 02:02:11,938 - db - INFO - Database connection closed
+2025-08-11 02:02:11,939 - __main__ - INFO - AI Engine shutdown complete
+2025-08-11 02:03:25,622 - __main__ - INFO - Processing job embeddings (limit: 100)
+2025-08-11 02:03:25,684 - __main__ - INFO - Job processing complete: 0 processed, 0 failed
+2025-08-11 02:03:25,684 - __main__ - INFO - Job processing results: {'processed': 0, 'failed': 0, 'total': 5}
+2025-08-11 02:03:25,746 - db - INFO - Database connection closed
+2025-08-11 02:03:25,746 - __main__ - INFO - AI Engine shutdown complete
+2025-08-11 02:06:18,871 - __main__ - INFO - Processing job embeddings (limit: 100)
+2025-08-11 02:06:18,939 - __main__ - INFO - Job processing complete: 0 processed, 0 failed
+2025-08-11 02:06:18,939 - __main__ - INFO - Job processing results: {'processed': 0, 'failed': 0, 'total': 5}
+2025-08-11 02:06:19,006 - db - INFO - Database connection closed
+2025-08-11 02:06:19,006 - __main__ - INFO - AI Engine shutdown complete
+2025-08-11 02:11:41,891 - __main__ - INFO - Processing job embeddings (limit: 100)
+2025-08-11 02:11:41,891 - __main__ - ERROR - Unexpected error: 'DatabaseManager' object has no attribute 'get_all_jobs'
+2025-08-11 02:11:41,956 - db - INFO - Database connection closed
+2025-08-11 02:11:41,957 - __main__ - INFO - AI Engine shutdown complete
+2025-08-11 02:15:35,447 - __main__ - INFO - Processing job embeddings (limit: 100)
+2025-08-11 02:15:35,514 - __main__ - INFO - Job processing complete: 0 processed, 0 failed
+2025-08-11 02:15:35,515 - __main__ - INFO - Job processing results: {'processed': 0, 'failed': 0, 'total': 5}
+2025-08-11 02:15:35,579 - db - INFO - Database connection closed
+2025-08-11 02:15:35,580 - __main__ - INFO - AI Engine shutdown complete
+2025-08-11 02:21:08,354 - __main__ - INFO - Processing job embeddings (limit: 100)
+2025-08-11 02:21:08,419 - __main__ - INFO - Job processing complete: 0 processed, 0 failed
+2025-08-11 02:21:08,419 - __main__ - INFO - Job processing results: {'processed': 0, 'failed': 0, 'total': 5}
+2025-08-11 02:21:08,495 - db - INFO - Database connection closed
+2025-08-11 02:21:08,495 - __main__ - INFO - AI Engine shutdown complete
+2025-08-11 02:40:13,774 - __main__ - INFO - Processing job embeddings (limit: 100)
+2025-08-11 02:40:13,837 - __main__ - INFO - Found 5 jobs without embeddings
+2025-08-11 02:40:14,088 - db - INFO - Embedding saved for job 6876bf95ee0ba5b49ebfe8a5
+2025-08-11 02:40:14,088 - __main__ - INFO - Generated embedding for job 6876bf95ee0ba5b49ebfe8a5
+2025-08-11 02:40:14,181 - db - INFO - Embedding saved for job 6878aa937a660cc518c39f53
+2025-08-11 02:40:14,182 - __main__ - INFO - Generated embedding for job 6878aa937a660cc518c39f53
+2025-08-11 02:40:14,273 - db - INFO - Embedding saved for job 68867e6e5a83c82f862ab764
+2025-08-11 02:40:14,273 - __main__ - INFO - Generated embedding for job 68867e6e5a83c82f862ab764
+2025-08-11 02:40:14,369 - db - INFO - Embedding saved for job 688855686c3e85235f8ddbf0
+2025-08-11 02:40:14,370 - __main__ - INFO - Generated embedding for job 688855686c3e85235f8ddbf0
+2025-08-11 02:40:14,463 - db - INFO - Embedding saved for job 68984b0c9c81b8ab0eea96b2
+2025-08-11 02:40:14,463 - __main__ - INFO - Generated embedding for job 68984b0c9c81b8ab0eea96b2
+2025-08-11 02:40:14,464 - __main__ - INFO - Job processing complete: 5 processed, 0 failed
+2025-08-11 02:40:14,464 - __main__ - INFO - Job processing results: {'processed': 5, 'failed': 0, 'total': 5}
+2025-08-11 02:40:14,530 - db - INFO - Database connection closed
+2025-08-11 02:40:14,534 - __main__ - INFO - AI Engine shutdown complete

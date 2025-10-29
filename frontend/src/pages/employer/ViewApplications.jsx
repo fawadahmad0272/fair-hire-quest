@@ -3,6 +3,7 @@ import { useParams } from "react-router-dom";
 import api from "../../api";
 import { toast } from "react-toastify";
 import Spinner from "../../components/employerDashboard/Spinner";
+import { Link } from "react-router-dom";
 
 export default function ViewAppsPage() {
   const { id } = useParams();
@@ -51,27 +52,26 @@ export default function ViewAppsPage() {
     setShowModal(true);
   };
 
-const handleInterviewConfirm = async () => {
-  if (!interviewDate) return toast.error("Please select interview date");
+  const handleInterviewConfirm = async () => {
+    if (!interviewDate) return toast.error("Please select interview date");
 
-  try {
-    await api.put(`/jobs/applications/${selectedApp._id}/status`, {
-      status: "interview",
-      interviewDate,
-      mode,
-    });
+    try {
+      await api.put(`/jobs/applications/${selectedApp._id}/status`, {
+        status: "interview",
+        interviewDate,
+        mode,
+      });
 
-    toast.success("Interview scheduled");
-    setShowModal(false);
-    setInterviewDate("");
+      toast.success("Interview scheduled");
+      setShowModal(false);
+      setInterviewDate("");
 
-    const appsRes = await api.get(`/jobs/${id}/applications`);
-    setApplications(appsRes.data);
-  } catch (err) {
-    toast.error("Failed to schedule interview");
-  }
-};
-
+      const appsRes = await api.get(`/jobs/${id}/applications`);
+      setApplications(appsRes.data);
+    } catch (err) {
+      toast.error("Failed to schedule interview");
+    }
+  };
 
   return (
     <div className="p-6 bg-gradient-to-r from-blue-50 to-teal-50 min-h-screen">
@@ -174,14 +174,17 @@ const handleInterviewConfirm = async () => {
                       >
                         rejected
                       </button>
-                      {(app.status === "applied" || app.status === "interview" || app.status === "hired") &&
+                      {(app.status === "applied" ||
+                        app.status === "interview" ||
+                        app.status === "hired") &&
                         app.userId?._id && (
-                          <a
-                            href={`/employer/applicant/${app.userId._id}?status=${app.status}`}
+                          <Link
+                            to={`/employer/applicant/${id}/${app.userId._id}?status=${app.status}`}
+                            state={{ parsedData: app.parsed_data }} // ← extra data pass kar rahe hain
                             className="text-xs bg-gray-200 text-gray-700 px-2 py-1 rounded hover:underline"
                           >
                             View Profile
-                          </a>
+                          </Link>
                         )}
                     </div>
                   </td>
@@ -203,7 +206,9 @@ const handleInterviewConfirm = async () => {
       {showModal && (
         <div className="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50">
           <div className="bg-white rounded-lg p-6 w-[400px] space-y-4 shadow-lg">
-            <h2 className="text-lg font-semibold text-gray-800">Schedule Interview</h2>
+            <h2 className="text-lg font-semibold text-gray-800">
+              Schedule Interview
+            </h2>
             <input
               type="datetime-local"
               className="w-full border p-2 rounded"

@@ -4,6 +4,7 @@ import User from "../models/User.js";
 import Application from "../models/Application.js";
 import protect from "../middleware/protect.js";
 import mongoose from "mongoose";
+import Resume from "../models/Resume.js"; // missing import
 
 const router = express.Router();
 
@@ -83,11 +84,10 @@ router.get("/dashboard", protect, async (req, res) => {
 });
 
 // routes/employer.js
-// Updated applicant profile route
+
 router.get("/applicant/:jobId/:userId", protect, async (req, res) => {
   const { jobId, userId } = req.params;
 
-  // Validate IDs
   if (
     !mongoose.Types.ObjectId.isValid(jobId) ||
     !mongoose.Types.ObjectId.isValid(userId)
@@ -96,7 +96,6 @@ router.get("/applicant/:jobId/:userId", protect, async (req, res) => {
   }
 
   try {
-    // Ensure logged-in employer owns the job
     const job = await Job.findOne({ _id: jobId, employerId: req.user._id });
     if (!job) {
       return res
@@ -104,29 +103,31 @@ router.get("/applicant/:jobId/:userId", protect, async (req, res) => {
         .json({ msg: "Not authorized to view this applicant" });
     }
 
-    // Find the application for this job & user
     const application = await Application.findOne({ jobId, userId });
     if (!application) {
       return res.status(404).json({ msg: "Application not found" });
     }
 
-    // Get user profile
     const user = await User.findById(userId).select(
-      "name email phone bio avatarUrl resumeUrl skills parsed_data"
+      "name email phone bio avatarUrl resumeUrl skills"
     );
     if (!user) {
       return res.status(404).json({ msg: "User not found" });
     }
 
-    // Prepare base response
+    // Fetch latest resume document for user
+    const resume = await Resume.findOne({ user_id: userId })
+      .sort({ uploadedAt: -1 })
+      .lean();
+
     let responseData = {
       bio: user.bio || null,
       avatarUrl: user.avatarUrl || null,
       skills: user.skills || [],
-      parsed_data: user.parsed_data || {},
+      parsed_data: resume?.parsed_data || {}, // parsed resume data
     };
 
-    // Hide personal details until hired
+    // Show full personal info only if hired, else anonymize
     if (application.status === "hired") {
       responseData = {
         ...responseData,

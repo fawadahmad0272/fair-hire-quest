@@ -29,11 +29,17 @@ class JobMatcher:
                 valid_jobs.append(job)
 
         if not job_embeddings:
+            logger.warning("No jobs with embeddings found")
             return []
 
         similarities = cosine_similarity([resume_emb], job_embeddings)[0]
+
+        for job, score in zip(valid_jobs, similarities):
+            logger.info(f"Job {job['_id']} similarity: {score:.4f}")
+
         top_k_indices = np.argsort(similarities)[::-1][:k]
         return [valid_jobs[i] for i in top_k_indices]
+
 
     def find_matches_for_resume(self, resume_id: str) -> List[Dict[str, Any]]:
         try:
@@ -122,31 +128,42 @@ class JobMatcher:
     def call_llm_matcher(self, parsed_resume: Dict[str, Any], jobs: List[Dict[str, Any]]) -> List[Dict[str, str]]:
         try:
             prompt = f"""
-    You are an intelligent job matcher AI. Match the following resume to the most relevant jobs below.
+                You are a smart job matching assistant AI.
 
-    Resume:
-    {parsed_resume}
+            Resume summary:
+            {parsed_resume}
 
-    Jobs:
-    {[
-                {
-                    "_id": str(job["_id"]),
-                    "title": job["title"],
-                    "description": job.get("description", "")[:300]
-                }
-                for job in jobs
-            ]}
+    Job listings:
+{[
+    {
+        "_id": str(job["_id"]),
+        "title": job["title"],
+        "description": job.get("description", "")[:300]
+    }
+    for job in jobs
+]}
 
-    Return only a list of JSON objects in this format:
-    [
-      {{
-        "job_id": "job_id_here",
-        "reason": "why this job is a good match"
-      }},
-      ...
-    ]
-    Only include up to 5 best matches.
-            """
+Instructions:
+- Return a JSON list of up to 5 best matching jobs for this resume.
+- Include jobs with at least 50% relevance.
+- Also include jobs that match key skills found in the resume, even if overall relevance is lower.
+- For each job, provide:
+  {{
+    "job_id": "job_id_here",
+    "reason": "Explain why this job is a good match based on skills or overall fit."
+  }}
+- If no strong matches exist, still return partial matches based on skills.
+- Only output the JSON list, no extra text.
+
+Example output:
+[
+  {{
+    "job_id": "abc123",
+    "reason": "Matches key skills Python, Django and relevant experience"
+  }},
+  ...
+]
+"""
 
             response = self.groq_client.chat.completions.create(
                 model="llama3-70b-8192",
@@ -157,14 +174,20 @@ class JobMatcher:
             result = response.choices[0].message.content.strip()
             logger.info(f"Groq Match Result: {result}")
 
-            # ✅ Extract JSON part using regex
+        # Extract JSON part using regex
             json_text_match = re.search(r"\[\s*{.*?}\s*]", result, re.DOTALL)
             if not json_text_match:
                 logger.error("❌ Failed to extract JSON list from LLM response")
                 return []
 
             try:
-                return eval(json_text_match.group(0))
+                matches = eval(json_text_match.group(0))
+            # If empty result, optionally do fallback skill-based filtering here
+                if not matches:
+                # Example fallback logic (pseudo code)
+                # matches = self.simple_skill_match(parsed_resume, jobs)
+                    pass
+                return matches
             except Exception as e:
                 logger.error(f"❌ Failed to eval extracted JSON: {e}")
                 return []

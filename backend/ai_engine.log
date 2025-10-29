@@ -947,3 +947,351 @@ Note that these job matches are hypothetical and not based on actual job listing
 2025-07-29 13:20:29,893 - __main__ - INFO - Batch processing results: {'processed': 1, 'failed': 0, 'total': 1}
 2025-07-29 13:20:30,032 - db - INFO - Database connection closed
 2025-07-29 13:20:30,032 - __main__ - INFO - AI Engine shutdown complete
+2025-08-11 01:08:25,278 - __main__ - INFO - Starting batch processing (limit: 100)
+2025-08-11 01:08:25,342 - __main__ - INFO - Found 1 pending resumes
+2025-08-11 01:08:25,342 - __main__ - INFO - Processing resume 6880b3a1e2a163f0c397910d
+2025-08-11 01:08:25,406 - __main__ - INFO - Extracting text from http://localhost:5000/uploads/Muhammad-Asad-Jamil-Resume_(2)_1754856472995_8821.pdf
+2025-08-11 01:08:25,732 - __main__ - INFO - Parsing resume sections for 6880b3a1e2a163f0c397910d
+2025-08-11 01:08:27,891 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-11 01:08:27,966 - db - INFO - Resume 6880b3a1e2a163f0c397910d updated successfully
+2025-08-11 01:08:27,967 - __main__ - INFO - Generating embedding for 6880b3a1e2a163f0c397910d
+2025-08-11 01:08:28,231 - db - INFO - Embedding saved for resume 6880b3a1e2a163f0c397910d
+2025-08-11 01:08:28,293 - __main__ - INFO - Generating embeddings for 1 new jobs...
+2025-08-11 01:08:28,293 - embedding - ERROR - Error generating job embedding: 'str' object has no attribute 'get'
+2025-08-11 01:08:28,358 - db - INFO - Embedding saved for job 68984b0c9c81b8ab0eea96b2
+2025-08-11 01:08:28,358 - __main__ - INFO - Finding job matches for 6880b3a1e2a163f0c397910d
+2025-08-11 01:08:28,494 - matcher - WARNING - No similar jobs found for resume embedding
+2025-08-11 01:08:28,559 - __main__ - INFO - Successfully processed resume 6880b3a1e2a163f0c397910d in 3.22 seconds
+2025-08-11 01:08:28,559 - __main__ - INFO - Batch processing complete: 1 processed, 0 failed
+2025-08-11 01:08:28,559 - __main__ - INFO - Batch processing results: {'processed': 1, 'failed': 0, 'total': 1}
+2025-08-11 01:08:28,625 - db - INFO - Database connection closed
+2025-08-11 01:08:28,626 - __main__ - INFO - AI Engine shutdown complete
+2025-08-11 01:19:14,161 - __main__ - INFO - Starting batch processing (limit: 100)
+2025-08-11 01:19:14,228 - __main__ - INFO - Found 1 pending resumes
+2025-08-11 01:19:14,229 - __main__ - INFO - Processing resume 6880b3a1e2a163f0c397910d
+2025-08-11 01:19:14,322 - __main__ - INFO - Extracting text from http://localhost:5000/uploads/Muhammad-Asad-Jamil-Resume_(2)_1754857135587_2178.pdf
+2025-08-11 01:19:14,645 - __main__ - INFO - Parsing resume sections for 6880b3a1e2a163f0c397910d
+2025-08-11 01:19:16,939 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-11 01:19:17,020 - db - INFO - Resume 6880b3a1e2a163f0c397910d updated successfully
+2025-08-11 01:19:17,020 - __main__ - INFO - Generating embedding for 6880b3a1e2a163f0c397910d
+2025-08-11 01:19:17,305 - db - INFO - Embedding saved for resume 6880b3a1e2a163f0c397910d
+2025-08-11 01:19:17,400 - __main__ - INFO - Finding job matches for 6880b3a1e2a163f0c397910d
+2025-08-11 01:19:17,604 - matcher - WARNING - No similar jobs found for resume embedding
+2025-08-11 01:19:17,613 - __main__ - INFO - Successfully processed resume 6880b3a1e2a163f0c397910d in 3.39 seconds
+2025-08-11 01:19:17,613 - __main__ - INFO - Batch processing complete: 1 processed, 0 failed
+2025-08-11 01:19:17,614 - __main__ - INFO - Batch processing results: {'processed': 1, 'failed': 0, 'total': 1}
+2025-08-11 01:19:17,703 - db - INFO - Database connection closed
+2025-08-11 01:19:17,703 - __main__ - INFO - AI Engine shutdown complete
+2025-08-11 01:35:39,632 - __main__ - INFO - Starting batch processing (limit: 100)
+2025-08-11 01:35:39,698 - __main__ - INFO - Found 1 pending resumes
+2025-08-11 01:35:39,698 - __main__ - INFO - Processing resume 6880b3a1e2a163f0c397910d
+2025-08-11 01:35:39,767 - __main__ - INFO - Extracting text from http://localhost:5000/uploads/Muhammad-Asad-Jamil-Resume_(2)_1754858107566_9316.pdf
+2025-08-11 01:35:40,074 - __main__ - INFO - Parsing resume sections for 6880b3a1e2a163f0c397910d
+2025-08-11 01:35:48,918 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-11 01:35:48,990 - db - INFO - Resume 6880b3a1e2a163f0c397910d updated successfully
+2025-08-11 01:35:48,991 - __main__ - INFO - Generating embedding for 6880b3a1e2a163f0c397910d
+2025-08-11 01:35:49,202 - db - INFO - Embedding saved for resume 6880b3a1e2a163f0c397910d
+2025-08-11 01:35:49,266 - __main__ - INFO - Finding job matches for 6880b3a1e2a163f0c397910d
+2025-08-11 01:35:49,396 - matcher - WARNING - No similar jobs found for resume embedding
+2025-08-11 01:35:49,457 - __main__ - INFO - Successfully processed resume 6880b3a1e2a163f0c397910d in 9.76 seconds
+2025-08-11 01:35:49,457 - __main__ - INFO - Batch processing complete: 1 processed, 0 failed
+2025-08-11 01:35:49,457 - __main__ - INFO - Batch processing results: {'processed': 1, 'failed': 0, 'total': 1}
+2025-08-11 01:35:49,529 - db - INFO - Database connection closed
+2025-08-11 01:35:49,529 - __main__ - INFO - AI Engine shutdown complete
+2025-08-11 01:38:30,634 - __main__ - INFO - Starting batch processing (limit: 100)
+2025-08-11 01:38:30,700 - __main__ - INFO - Found 1 pending resumes
+2025-08-11 01:38:30,700 - __main__ - INFO - Processing resume 6880b3a1e2a163f0c397910d
+2025-08-11 01:38:30,767 - __main__ - INFO - Extracting text from http://localhost:5000/uploads/Muhammad-Asad-Jamil-Resume_(2)_1754858294977_8561.pdf
+2025-08-11 01:38:31,048 - __main__ - INFO - Parsing resume sections for 6880b3a1e2a163f0c397910d
+2025-08-11 01:38:42,235 - groq._base_client - INFO - Retrying request to /openai/v1/chat/completions in 0.459282 seconds
+2025-08-11 01:38:44,862 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-11 01:38:44,938 - db - INFO - Resume 6880b3a1e2a163f0c397910d updated successfully
+2025-08-11 01:38:44,939 - __main__ - INFO - Generating embedding for 6880b3a1e2a163f0c397910d
+2025-08-11 01:38:45,156 - db - INFO - Embedding saved for resume 6880b3a1e2a163f0c397910d
+2025-08-11 01:38:45,222 - __main__ - INFO - Finding job matches for 6880b3a1e2a163f0c397910d
+2025-08-11 01:38:45,423 - matcher - WARNING - No similar jobs found for resume embedding
+2025-08-11 01:38:45,429 - __main__ - INFO - Successfully processed resume 6880b3a1e2a163f0c397910d in 14.73 seconds
+2025-08-11 01:38:45,429 - __main__ - INFO - Batch processing complete: 1 processed, 0 failed
+2025-08-11 01:38:45,429 - __main__ - INFO - Batch processing results: {'processed': 1, 'failed': 0, 'total': 1}
+2025-08-11 01:38:45,492 - db - INFO - Database connection closed
+2025-08-11 01:38:45,493 - __main__ - INFO - AI Engine shutdown complete
+2025-08-11 01:43:39,198 - __main__ - INFO - Starting batch processing (limit: 100)
+2025-08-11 01:43:39,261 - __main__ - INFO - Found 1 pending resumes
+2025-08-11 01:43:39,261 - __main__ - INFO - Processing resume 6880b3a1e2a163f0c397910d
+2025-08-11 01:43:39,326 - __main__ - INFO - Extracting text from http://localhost:5000/uploads/Muhammad-Asad-Jamil-Resume_(2)_1754858616488_7586.pdf
+2025-08-11 01:43:39,665 - __main__ - INFO - Parsing resume sections for 6880b3a1e2a163f0c397910d
+2025-08-11 01:43:42,323 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-11 01:43:42,395 - db - INFO - Resume 6880b3a1e2a163f0c397910d updated successfully
+2025-08-11 01:43:42,395 - __main__ - INFO - Generating embedding for 6880b3a1e2a163f0c397910d
+2025-08-11 01:43:42,573 - db - INFO - Embedding saved for resume 6880b3a1e2a163f0c397910d
+2025-08-11 01:43:42,641 - __main__ - INFO - Finding job matches for 6880b3a1e2a163f0c397910d
+2025-08-11 01:43:42,765 - matcher - WARNING - No jobs with embeddings found
+2025-08-11 01:43:42,766 - matcher - WARNING - No similar jobs found for resume embedding
+2025-08-11 01:43:42,777 - __main__ - INFO - Successfully processed resume 6880b3a1e2a163f0c397910d in 3.52 seconds
+2025-08-11 01:43:42,777 - __main__ - INFO - Batch processing complete: 1 processed, 0 failed
+2025-08-11 01:43:42,778 - __main__ - INFO - Batch processing results: {'processed': 1, 'failed': 0, 'total': 1}
+2025-08-11 01:43:42,844 - db - INFO - Database connection closed
+2025-08-11 01:43:42,845 - __main__ - INFO - AI Engine shutdown complete
+2025-08-11 01:43:51,451 - __main__ - INFO - Starting batch processing (limit: 100)
+2025-08-11 01:43:51,518 - __main__ - INFO - No pending resumes found
+2025-08-11 01:43:51,519 - __main__ - INFO - Batch processing results: {'processed': 0, 'failed': 0}
+2025-08-11 01:43:51,583 - db - INFO - Database connection closed
+2025-08-11 01:43:51,584 - __main__ - INFO - AI Engine shutdown complete
+2025-08-11 02:40:53,636 - __main__ - INFO - Starting batch processing (limit: 100)
+2025-08-11 02:40:53,704 - __main__ - INFO - Found 1 pending resumes
+2025-08-11 02:40:53,704 - __main__ - INFO - Processing resume 6880b3a1e2a163f0c397910d
+2025-08-11 02:40:53,769 - __main__ - INFO - Extracting text from http://localhost:5000/uploads/Muhammad-Asad-Jamil-Resume_(2)_1754862040921_370.pdf
+2025-08-11 02:40:53,977 - __main__ - INFO - Parsing resume sections for 6880b3a1e2a163f0c397910d
+2025-08-11 02:40:55,963 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-11 02:40:56,037 - db - INFO - Resume 6880b3a1e2a163f0c397910d updated successfully
+2025-08-11 02:40:56,037 - __main__ - INFO - Generating embedding for 6880b3a1e2a163f0c397910d
+2025-08-11 02:40:56,251 - db - INFO - Embedding saved for resume 6880b3a1e2a163f0c397910d
+2025-08-11 02:40:56,313 - __main__ - INFO - Jobs without embedding: 0
+2025-08-11 02:40:56,313 - __main__ - INFO - Finding job matches for 6880b3a1e2a163f0c397910d
+2025-08-11 02:40:56,519 - matcher - INFO - Job 6876bf95ee0ba5b49ebfe8a5 similarity: 0.3581
+2025-08-11 02:40:56,520 - matcher - INFO - Job 6878aa937a660cc518c39f53 similarity: 0.2463
+2025-08-11 02:40:56,520 - matcher - INFO - Job 68867e6e5a83c82f862ab764 similarity: 0.3469
+2025-08-11 02:40:56,520 - matcher - INFO - Job 688855686c3e85235f8ddbf0 similarity: 0.3440
+2025-08-11 02:40:56,521 - matcher - INFO - Job 68984b0c9c81b8ab0eea96b2 similarity: 0.1765
+2025-08-11 02:40:56,542 - matcher - ERROR - Error in find_matches_for_resume: 'JobMatcher' object has no attribute 'call_llm_matcher'
+2025-08-11 02:40:56,545 - __main__ - INFO - Successfully processed resume 6880b3a1e2a163f0c397910d in 2.84 seconds
+2025-08-11 02:40:56,545 - __main__ - INFO - Batch processing complete: 1 processed, 0 failed
+2025-08-11 02:40:56,545 - __main__ - INFO - Batch processing results: {'processed': 1, 'failed': 0, 'total': 1}
+2025-08-11 02:40:56,609 - db - INFO - Database connection closed
+2025-08-11 02:40:56,610 - __main__ - INFO - AI Engine shutdown complete
+2025-08-11 02:50:45,614 - __main__ - INFO - Starting batch processing (limit: 100)
+2025-08-11 02:50:45,677 - __main__ - INFO - Found 1 pending resumes
+2025-08-11 02:50:45,678 - __main__ - INFO - Processing resume 6880b3a1e2a163f0c397910d
+2025-08-11 02:50:45,740 - __main__ - INFO - Extracting text from http://localhost:5000/uploads/Muhammad-Asad-Jamil-Resume_(2)_1754862634091_8105.pdf
+2025-08-11 02:50:45,982 - __main__ - INFO - Parsing resume sections for 6880b3a1e2a163f0c397910d
+2025-08-11 02:50:49,438 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-11 02:50:49,507 - db - INFO - Resume 6880b3a1e2a163f0c397910d updated successfully
+2025-08-11 02:50:49,507 - __main__ - INFO - Generating embedding for 6880b3a1e2a163f0c397910d
+2025-08-11 02:50:49,789 - db - INFO - Embedding saved for resume 6880b3a1e2a163f0c397910d
+2025-08-11 02:50:49,853 - __main__ - INFO - Jobs without embedding: 0
+2025-08-11 02:50:49,853 - __main__ - INFO - Finding job matches for 6880b3a1e2a163f0c397910d
+2025-08-11 02:50:50,049 - matcher - INFO - Job 6876bf95ee0ba5b49ebfe8a5 similarity: 0.3348
+2025-08-11 02:50:50,050 - matcher - INFO - Job 6878aa937a660cc518c39f53 similarity: 0.2042
+2025-08-11 02:50:50,050 - matcher - INFO - Job 68867e6e5a83c82f862ab764 similarity: 0.2975
+2025-08-11 02:50:50,050 - matcher - INFO - Job 688855686c3e85235f8ddbf0 similarity: 0.3194
+2025-08-11 02:50:50,051 - matcher - INFO - Job 68984b0c9c81b8ab0eea96b2 similarity: 0.1833
+2025-08-11 02:50:50,803 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-11 02:50:50,804 - matcher - INFO - Groq Match Result: [
+  {
+    "job_id": "688855686c3e85235f8ddbf0",
+    "reason": "Matches key skill Flutter (Dart) and relevant experience in Android app development"
+  },
+  {
+    "job_id": "68867e6e5a83c82f862ab764",
+    "reason": "Matches key skill Java (Android) and relevant experience in Android app development"
+  }
+]
+2025-08-11 02:50:50,805 - matcher - INFO - Matched 2 jobs for resume 6880b3a1e2a163f0c397910d
+2025-08-11 02:50:50,805 - matcher - INFO -  Attempting to save 2 matches for resume 6880b3a1e2a163f0c397910d and user 687f3c2b7f7b237cc64bae16
+2025-08-11 02:50:50,874 - db - INFO - Saved 2 matches for resume 6880b3a1e2a163f0c397910d (user: 687f3c2b7f7b237cc64bae16)
+2025-08-11 02:50:50,874 - matcher - INFO - Saved 2 matches for resume 6880b3a1e2a163f0c397910d (user: 687f3c2b7f7b237cc64bae16)
+2025-08-11 02:50:50,884 - __main__ - INFO - Found 2 matches for 6880b3a1e2a163f0c397910d
+2025-08-11 02:50:50,951 - db - INFO - Saved 2 matches for resume 6880b3a1e2a163f0c397910d (user: 687f3c2b7f7b237cc64bae16)
+2025-08-11 02:50:50,954 - __main__ - INFO - Successfully processed resume 6880b3a1e2a163f0c397910d in 5.27 seconds
+2025-08-11 02:50:50,954 - __main__ - INFO - Batch processing complete: 1 processed, 0 failed
+2025-08-11 02:50:50,954 - __main__ - INFO - Batch processing results: {'processed': 1, 'failed': 0, 'total': 1}
+2025-08-11 02:50:51,016 - db - INFO - Database connection closed
+2025-08-11 02:50:51,016 - __main__ - INFO - AI Engine shutdown complete
+2025-08-11 02:55:43,846 - __main__ - INFO - Starting batch processing (limit: 100)
+2025-08-11 02:55:43,911 - __main__ - INFO - Found 1 pending resumes
+2025-08-11 02:55:43,913 - __main__ - INFO - Processing resume 68783bcf8fe7f6a7178f5156
+2025-08-11 02:55:43,975 - __main__ - INFO - Extracting text from http://localhost:5000/uploads/Muhammad-Asad-Jamil-Resume_(2)_1754862924244_9608.pdf
+2025-08-11 02:55:44,370 - __main__ - INFO - Parsing resume sections for 68783bcf8fe7f6a7178f5156
+2025-08-11 02:55:46,471 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-11 02:55:46,539 - db - INFO - Resume 68783bcf8fe7f6a7178f5156 updated successfully
+2025-08-11 02:55:46,539 - __main__ - INFO - Generating embedding for 68783bcf8fe7f6a7178f5156
+2025-08-11 02:55:46,744 - db - INFO - Embedding saved for resume 68783bcf8fe7f6a7178f5156
+2025-08-11 02:55:46,822 - __main__ - INFO - Jobs without embedding: 0
+2025-08-11 02:55:46,822 - __main__ - INFO - Finding job matches for 68783bcf8fe7f6a7178f5156
+2025-08-11 02:55:47,018 - matcher - INFO - Job 6876bf95ee0ba5b49ebfe8a5 similarity: 0.3347
+2025-08-11 02:55:47,018 - matcher - INFO - Job 6878aa937a660cc518c39f53 similarity: 0.2117
+2025-08-11 02:55:47,018 - matcher - INFO - Job 68867e6e5a83c82f862ab764 similarity: 0.2995
+2025-08-11 02:55:47,018 - matcher - INFO - Job 688855686c3e85235f8ddbf0 similarity: 0.3197
+2025-08-11 02:55:47,018 - matcher - INFO - Job 68984b0c9c81b8ab0eea96b2 similarity: 0.1951
+2025-08-11 02:55:47,916 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-11 02:55:47,916 - matcher - INFO - Groq Match Result: [
+  {
+    "job_id": "688855686c3e85235f8ddbf0",
+    "reason": "Matches key skill Flutter (Dart) and relevant experience in Android app development"
+  },
+  {
+    "job_id": "68867e6e5a83c82f862ab764",
+    "reason": "Matches key skill Java (Android) and relevant experience in Android app development"
+  },
+  {
+    "job_id": "6876bf95ee0ba5b49ebfe8a5",
+    "reason": "Matches key skill Python and relevant experience in web development"
+  }
+]
+2025-08-11 02:55:47,916 - matcher - INFO - Matched 3 jobs for resume 68783bcf8fe7f6a7178f5156
+2025-08-11 02:55:47,916 - matcher - INFO -  Attempting to save 3 matches for resume 68783bcf8fe7f6a7178f5156 and user 6875108e90f502d6c5cccf00
+2025-08-11 02:55:47,993 - db - INFO - Saved 3 matches for resume 68783bcf8fe7f6a7178f5156 (user: 6875108e90f502d6c5cccf00)
+2025-08-11 02:55:47,993 - matcher - INFO - Saved 3 matches for resume 68783bcf8fe7f6a7178f5156 (user: 6875108e90f502d6c5cccf00)
+2025-08-11 02:55:48,013 - __main__ - INFO - Found 3 matches for 68783bcf8fe7f6a7178f5156
+2025-08-11 02:55:48,095 - db - INFO - Saved 3 matches for resume 68783bcf8fe7f6a7178f5156 (user: 6875108e90f502d6c5cccf00)
+2025-08-11 02:55:48,095 - __main__ - INFO - Successfully processed resume 68783bcf8fe7f6a7178f5156 in 4.18 seconds
+2025-08-11 02:55:48,095 - __main__ - INFO - Batch processing complete: 1 processed, 0 failed
+2025-08-11 02:55:48,095 - __main__ - INFO - Batch processing results: {'processed': 1, 'failed': 0, 'total': 1}
+2025-08-11 02:55:48,163 - db - INFO - Database connection closed
+2025-08-11 02:55:48,163 - __main__ - INFO - AI Engine shutdown complete
+2025-08-11 03:05:04,554 - __main__ - INFO - Starting batch processing (limit: 100)
+2025-08-11 03:05:04,619 - __main__ - INFO - Found 1 pending resumes
+2025-08-11 03:05:04,619 - __main__ - INFO - Processing resume 68783bcf8fe7f6a7178f5156
+2025-08-11 03:05:04,688 - __main__ - INFO - Extracting text from http://localhost:5000/uploads/Muhammad-Asad-Jamil-Resume_(2)_1754863466222_9758.pdf
+2025-08-11 03:05:05,368 - __main__ - INFO - Parsing resume sections for 68783bcf8fe7f6a7178f5156
+2025-08-11 03:05:07,435 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-11 03:05:07,515 - db - INFO - Resume 68783bcf8fe7f6a7178f5156 updated successfully
+2025-08-11 03:05:07,515 - __main__ - INFO - Generating embedding for 68783bcf8fe7f6a7178f5156
+2025-08-11 03:05:07,959 - db - INFO - Embedding saved for resume 68783bcf8fe7f6a7178f5156
+2025-08-11 03:05:08,024 - __main__ - INFO - Jobs without embedding: 0
+2025-08-11 03:05:08,025 - __main__ - INFO - Finding job matches for 68783bcf8fe7f6a7178f5156
+2025-08-11 03:05:08,224 - matcher - INFO - Job 6876bf95ee0ba5b49ebfe8a5 similarity: 0.3337
+2025-08-11 03:05:08,224 - matcher - INFO - Job 6878aa937a660cc518c39f53 similarity: 0.1961
+2025-08-11 03:05:08,226 - matcher - INFO - Job 68867e6e5a83c82f862ab764 similarity: 0.3049
+2025-08-11 03:05:08,226 - matcher - INFO - Job 688855686c3e85235f8ddbf0 similarity: 0.3153
+2025-08-11 03:05:08,226 - matcher - INFO - Job 68984b0c9c81b8ab0eea96b2 similarity: 0.1991
+2025-08-11 03:05:09,225 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-11 03:05:09,229 - matcher - INFO - Groq Match Result: [
+  {
+    "job_id": "688855686c3e85235f8ddbf0",
+    "reason": "Matches key skill Flutter, which is mentioned in the resume"
+  },
+  {
+    "job_id": "68867e6e5a83c82f862ab764",
+    "reason": "Matches key skill Android, which is mentioned in the resume"
+  },
+  {
+    "job_id": "6876bf95ee0ba5b49ebfe8a5",
+    "reason": "Although no direct skill match, the job title 'Bubble Developer' suggests a web development role, which aligns with the candidate's skills in Python, web technologies, and cloud deployment"
+  }
+]
+2025-08-11 03:05:09,229 - matcher - INFO - Matched 3 jobs for resume 68783bcf8fe7f6a7178f5156
+2025-08-11 03:05:09,229 - matcher - INFO -  Attempting to save 3 matches for resume 68783bcf8fe7f6a7178f5156 and user 6875108e90f502d6c5cccf00
+2025-08-11 03:05:09,299 - db - INFO - Saved 3 matches for resume 68783bcf8fe7f6a7178f5156 (user: 6875108e90f502d6c5cccf00)
+2025-08-11 03:05:09,299 - matcher - INFO - Saved 3 matches for resume 68783bcf8fe7f6a7178f5156 (user: 6875108e90f502d6c5cccf00)
+2025-08-11 03:05:09,321 - __main__ - INFO - Found 3 matches for 68783bcf8fe7f6a7178f5156
+2025-08-11 03:05:09,388 - db - INFO - Saved 3 matches for resume 68783bcf8fe7f6a7178f5156 (user: 6875108e90f502d6c5cccf00)
+2025-08-11 03:05:09,394 - __main__ - INFO - Successfully processed resume 68783bcf8fe7f6a7178f5156 in 4.78 seconds
+2025-08-11 03:05:09,394 - __main__ - INFO - Batch processing complete: 1 processed, 0 failed
+2025-08-11 03:05:09,394 - __main__ - INFO - Batch processing results: {'processed': 1, 'failed': 0, 'total': 1}
+2025-08-11 03:05:09,459 - db - INFO - Database connection closed
+2025-08-11 03:05:09,459 - __main__ - INFO - AI Engine shutdown complete
+2025-08-11 03:13:03,294 - __main__ - INFO - Starting batch processing (limit: 100)
+2025-08-11 03:13:03,363 - __main__ - INFO - Found 1 pending resumes
+2025-08-11 03:13:03,363 - __main__ - INFO - Processing resume 68867f77e2a163f0c3979283
+2025-08-11 03:13:03,426 - __main__ - INFO - Extracting text from http://localhost:5000/uploads/SST,_Muhammad_Huzaifa_Shoukat_1754863955103_6787.pdf
+2025-08-11 03:13:03,685 - __main__ - INFO - Parsing resume sections for 68867f77e2a163f0c3979283
+2025-08-11 03:13:06,960 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-11 03:13:07,026 - db - INFO - Resume 68867f77e2a163f0c3979283 updated successfully
+2025-08-11 03:13:07,037 - __main__ - INFO - Generating embedding for 68867f77e2a163f0c3979283
+2025-08-11 03:13:07,373 - db - INFO - Embedding saved for resume 68867f77e2a163f0c3979283
+2025-08-11 03:13:07,443 - __main__ - INFO - Jobs without embedding: 0
+2025-08-11 03:13:07,443 - __main__ - INFO - Finding job matches for 68867f77e2a163f0c3979283
+2025-08-11 03:13:07,648 - matcher - INFO - Job 6876bf95ee0ba5b49ebfe8a5 similarity: 0.2054
+2025-08-11 03:13:07,648 - matcher - INFO - Job 6878aa937a660cc518c39f53 similarity: 0.0837
+2025-08-11 03:13:07,648 - matcher - INFO - Job 68867e6e5a83c82f862ab764 similarity: 0.1581
+2025-08-11 03:13:07,648 - matcher - INFO - Job 688855686c3e85235f8ddbf0 similarity: 0.2057
+2025-08-11 03:13:07,648 - matcher - INFO - Job 68984b0c9c81b8ab0eea96b2 similarity: 0.1451
+2025-08-11 03:13:08,311 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-11 03:13:08,312 - matcher - INFO - Groq Match Result: [
+  {
+    "job_id": "68867e6e5a83c82f862ab764",
+    "reason": "Matches key skill Android App Development and relevant experience in Java Android Studio"
+  }
+]
+2025-08-11 03:13:08,315 - matcher - INFO - Matched 1 jobs for resume 68867f77e2a163f0c3979283
+2025-08-11 03:13:08,315 - matcher - INFO -  Attempting to save 1 matches for resume 68867f77e2a163f0c3979283 and user 68867f4d5a83c82f862abdb2
+2025-08-11 03:13:08,378 - db - INFO - Saved 1 matches for resume 68867f77e2a163f0c3979283 (user: 68867f4d5a83c82f862abdb2)
+2025-08-11 03:13:08,378 - matcher - INFO - Saved 1 matches for resume 68867f77e2a163f0c3979283 (user: 68867f4d5a83c82f862abdb2)
+2025-08-11 03:13:08,400 - __main__ - INFO - Found 1 matches for 68867f77e2a163f0c3979283
+2025-08-11 03:13:08,469 - db - INFO - Saved 1 matches for resume 68867f77e2a163f0c3979283 (user: 68867f4d5a83c82f862abdb2)
+2025-08-11 03:13:08,474 - __main__ - INFO - Successfully processed resume 68867f77e2a163f0c3979283 in 5.11 seconds
+2025-08-11 03:13:08,474 - __main__ - INFO - Batch processing complete: 1 processed, 0 failed
+2025-08-11 03:13:08,476 - __main__ - INFO - Batch processing results: {'processed': 1, 'failed': 0, 'total': 1}
+2025-08-11 03:13:08,541 - db - INFO - Database connection closed
+2025-08-11 03:13:08,541 - __main__ - INFO - AI Engine shutdown complete
+2025-08-11 13:00:33,135 - __main__ - INFO - Starting batch processing (limit: 100)
+2025-08-11 13:00:33,436 - __main__ - INFO - Found 1 pending resumes
+2025-08-11 13:00:33,436 - __main__ - INFO - Processing resume 6880b3a1e2a163f0c397910d
+2025-08-11 13:00:33,591 - __main__ - INFO - Extracting text from http://localhost:5000/uploads/Muhammad-Asad-Jamil-Resume_(2)_1754899172608_2544.pdf
+2025-08-11 13:00:33,960 - __main__ - INFO - Parsing resume sections for 6880b3a1e2a163f0c397910d
+2025-08-11 13:00:36,401 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-11 13:00:36,595 - db - INFO - Resume 6880b3a1e2a163f0c397910d updated successfully
+2025-08-11 13:00:36,595 - __main__ - INFO - Generating embedding for 6880b3a1e2a163f0c397910d
+2025-08-11 13:00:37,215 - db - INFO - Embedding saved for resume 6880b3a1e2a163f0c397910d
+2025-08-11 13:00:37,299 - __main__ - INFO - Jobs without embedding: 0
+2025-08-11 13:00:37,299 - __main__ - INFO - Finding job matches for 6880b3a1e2a163f0c397910d
+2025-08-11 13:00:37,843 - matcher - INFO - Job 6876bf95ee0ba5b49ebfe8a5 similarity: 0.3375
+2025-08-11 13:00:37,845 - matcher - INFO - Job 6878aa937a660cc518c39f53 similarity: 0.2136
+2025-08-11 13:00:37,845 - matcher - INFO - Job 68867e6e5a83c82f862ab764 similarity: 0.2980
+2025-08-11 13:00:37,845 - matcher - INFO - Job 688855686c3e85235f8ddbf0 similarity: 0.3114
+2025-08-11 13:00:37,845 - matcher - INFO - Job 68984b0c9c81b8ab0eea96b2 similarity: 0.2061
+2025-08-11 13:00:38,855 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-11 13:00:38,855 - matcher - INFO - Groq Match Result: [
+  {
+    "job_id": "68867e6e5a83c82f862ab764",
+    "reason": "Matches key skill Android and relevant experience in mobile app development"
+  },
+  {
+    "job_id": "688855686c3e85235f8ddbf0",
+    "reason": "Matches key skill Flutter and relevant experience in mobile app development"
+  }
+]
+2025-08-11 13:00:38,862 - matcher - INFO - Matched 2 jobs for resume 6880b3a1e2a163f0c397910d
+2025-08-11 13:00:38,862 - matcher - INFO -  Attempting to save 2 matches for resume 6880b3a1e2a163f0c397910d and user 687f3c2b7f7b237cc64bae16
+2025-08-11 13:00:38,959 - db - INFO - Saved 2 matches for resume 6880b3a1e2a163f0c397910d (user: 687f3c2b7f7b237cc64bae16)
+2025-08-11 13:00:38,959 - matcher - INFO - Saved 2 matches for resume 6880b3a1e2a163f0c397910d (user: 687f3c2b7f7b237cc64bae16)
+2025-08-11 13:00:39,075 - __main__ - INFO - Found 2 matches for 6880b3a1e2a163f0c397910d
+2025-08-11 13:00:39,193 - db - INFO - Saved 2 matches for resume 6880b3a1e2a163f0c397910d (user: 687f3c2b7f7b237cc64bae16)
+2025-08-11 13:00:39,203 - __main__ - INFO - Successfully processed resume 6880b3a1e2a163f0c397910d in 5.77 seconds
+2025-08-11 13:00:39,203 - __main__ - INFO - Batch processing complete: 1 processed, 0 failed
+2025-08-11 13:00:39,203 - __main__ - INFO - Batch processing results: {'processed': 1, 'failed': 0, 'total': 1}
+2025-08-11 13:00:39,894 - db - INFO - Database connection closed
+2025-08-11 13:00:39,894 - __main__ - INFO - AI Engine shutdown complete
+2025-08-11 13:15:31,322 - __main__ - INFO - Starting batch processing (limit: 100)
+2025-08-11 13:15:31,459 - __main__ - INFO - Found 1 pending resumes
+2025-08-11 13:15:31,459 - __main__ - INFO - Processing resume 6880b3a1e2a163f0c397910d
+2025-08-11 13:15:31,568 - __main__ - INFO - Extracting text from http://localhost:5000/uploads/Muhammad-Asad-Jamil-Resume_(2)_1754900099329_7364.pdf
+2025-08-11 13:15:32,478 - __main__ - INFO - Parsing resume sections for 6880b3a1e2a163f0c397910d
+2025-08-11 13:15:36,071 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-11 13:15:36,188 - db - INFO - Resume 6880b3a1e2a163f0c397910d updated successfully
+2025-08-11 13:15:36,188 - __main__ - INFO - Generating embedding for 6880b3a1e2a163f0c397910d
+2025-08-11 13:15:37,409 - db - INFO - Embedding saved for resume 6880b3a1e2a163f0c397910d
+2025-08-11 13:15:37,500 - __main__ - INFO - Jobs without embedding: 0
+2025-08-11 13:15:37,500 - __main__ - INFO - Finding job matches for 6880b3a1e2a163f0c397910d
+2025-08-11 13:15:38,295 - matcher - INFO - Job 6876bf95ee0ba5b49ebfe8a5 similarity: 0.3606
+2025-08-11 13:15:38,295 - matcher - INFO - Job 6878aa937a660cc518c39f53 similarity: 0.2490
+2025-08-11 13:15:38,295 - matcher - INFO - Job 68867e6e5a83c82f862ab764 similarity: 0.3579
+2025-08-11 13:15:38,295 - matcher - INFO - Job 688855686c3e85235f8ddbf0 similarity: 0.3427
+2025-08-11 13:15:38,300 - matcher - INFO - Job 68984b0c9c81b8ab0eea96b2 similarity: 0.1889
+2025-08-11 13:15:39,856 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-11 13:15:39,856 - matcher - INFO - Groq Match Result: [
+  {
+    "job_id": "688855686c3e85235f8ddbf0",
+    "reason": "Matches key skill Flutter and relevant experience in Mobile App Development"
+  },
+  {
+    "job_id": "68867e6e5a83c82f862ab764",
+    "reason": "Matches key skill Java (Android) and relevant experience in Mobile App Development"
+  },
+  {
+    "job_id": "6876bf95ee0ba5b49ebfe8a5",
+    "reason": "Matches overall fit as a developer with skills in Python, web technologies, and cloud deployment"
+  }
+]
+2025-08-11 13:15:39,856 - matcher - INFO - Matched 3 jobs for resume 6880b3a1e2a163f0c397910d
+2025-08-11 13:15:39,856 - matcher - INFO -  Attempting to save 3 matches for resume 6880b3a1e2a163f0c397910d and user 687f3c2b7f7b237cc64bae16
+2025-08-11 13:15:40,061 - db - INFO - Saved 3 matches for resume 6880b3a1e2a163f0c397910d (user: 687f3c2b7f7b237cc64bae16)
+2025-08-11 13:15:40,061 - matcher - INFO - Saved 3 matches for resume 6880b3a1e2a163f0c397910d (user: 687f3c2b7f7b237cc64bae16)
+2025-08-11 13:15:40,088 - __main__ - INFO - Found 3 matches for 6880b3a1e2a163f0c397910d
+2025-08-11 13:15:40,266 - db - INFO - Saved 3 matches for resume 6880b3a1e2a163f0c397910d (user: 687f3c2b7f7b237cc64bae16)
+2025-08-11 13:15:40,271 - __main__ - INFO - Successfully processed resume 6880b3a1e2a163f0c397910d in 8.81 seconds
+2025-08-11 13:15:40,273 - __main__ - INFO - Batch processing complete: 1 processed, 0 failed
+2025-08-11 13:15:40,274 - __main__ - INFO - Batch processing results: {'processed': 1, 'failed': 0, 'total': 1}
+2025-08-11 13:15:40,475 - db - INFO - Database connection closed
+2025-08-11 13:15:40,476 - __main__ - INFO - AI Engine shutdown complete

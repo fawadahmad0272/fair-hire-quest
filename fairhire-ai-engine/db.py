@@ -89,11 +89,18 @@ class DatabaseManager:
     #
     def get_jobs_without_embedding(self) -> List[Dict[str, Any]]:
         try:
-            jobs = self.db[config.JOBS_COLLECTION].find({"embedding": {"$exists": False}})
+            jobs = self.db[config.JOBS_COLLECTION].find({
+                "$or": [
+                    {"embedding": {"$exists": False}},
+                    {"embedding": None},
+                    {"embedding": []}
+                ]
+            })
             return list(jobs)
         except Exception as e:
             logger.error(f"Error fetching jobs without embedding: {e}")
             return []
+
 
     def get_all_jobs(self) -> List[Dict]:
         try:
@@ -186,5 +193,37 @@ class DatabaseManager:
         except Exception as e:
             logger.error(f"Error saving matches with user_id for resume {resume_id}: {e}")
 
+
+#----
+# def save_matches_with_user(self, resume_id: str, user_id: str, job_matches: List[Dict]):
+#         try:
+#             filter_query = {
+#                 "resume_id": ObjectId(resume_id),
+#                 "user_id": ObjectId(user_id)
+#             }
+#             update_doc = {
+#                 "$set": {
+#                     "matches": job_matches,
+#                     "updated_at": datetime.utcnow()
+#             },
+#                 "$setOnInsert": {
+#                  "created_at": datetime.utcnow()
+#                 }
+#             }
+
+#             result = self.db[config.MATCHES_COLLECTION].update_one(
+#                 filter_query,
+#                  update_doc,
+#                  upsert=True
+#             )
+
+#             if result.upserted_id:
+#                 logger.info(f"Inserted new matches document for resume {resume_id} and user {user_id}")
+#             elif result.modified_count > 0:
+#                 logger.info(f"Updated matches document for resume {resume_id} and user {user_id}")
+#             else:
+#                 logger.warning(f"No changes made to matches document for resume {resume_id} and user {user_id}")
+#         except Exception as e:
+#             logger.error(f"Error saving matches with user_id for resume {resume_id}: {e}")
 # ✅ Global database instance
 db_manager = DatabaseManager()

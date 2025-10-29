@@ -80,12 +80,15 @@ class AIEnginePipeline:
 
                 # ✅ Embed new jobs on-the-fly if needed
                 job_docs = list(db_manager.get_jobs_without_embedding())
+                logger.info(f"Jobs without embedding: {len(job_docs)}")
+
                 if job_docs:
                     logger.info(f"Generating embeddings for {len(job_docs)} new jobs...")
                     for job in job_docs:
-                        job_text = f"{job.get('title', '')}\n{job.get('description', '')}"
-                        job_embedding = embedding_generator.generate_job_embedding(job_text)
+                        job_embedding = embedding_generator.generate_job_embedding(job)
                         db_manager.save_job_embedding(str(job['_id']), job_embedding)
+
+
 
                 logger.info(f"Finding job matches for {resume_id}")
                 matches = job_matcher.find_matches_for_resume(resume_id)
@@ -152,13 +155,17 @@ class AIEnginePipeline:
         logger.info(f"Batch processing complete: {processed} processed, {failed} failed")
         return results
 
+    
     def process_jobs(self, limit: int = 100) -> Dict[str, Any]:
         logger.info(f"Processing job embeddings (limit: {limit})")
-        jobs = db_manager.get_all_jobs()
+
+        jobs = db_manager.get_jobs_without_embedding()
 
         if not jobs:
-            logger.info("No jobs found")
+            logger.info("No jobs found without embedding")
             return {'processed': 0, 'failed': 0}
+
+        logger.info(f"Found {len(jobs)} jobs without embeddings")
 
         processed = 0
         failed = 0
@@ -167,8 +174,7 @@ class AIEnginePipeline:
             try:
                 job_id = str(job['_id'])
 
-                if 'embedding' in job:
-                    continue
+            # No need to check embedding existence here, since filtered before
 
                 embedding = embedding_generator.generate_job_embedding(job)
 
@@ -192,6 +198,7 @@ class AIEnginePipeline:
 
         logger.info(f"Job processing complete: {processed} processed, {failed} failed")
         return results
+    
 
     def run_full_pipeline(self, resume_limit: int = 100, job_limit: int = 100) -> Dict[str, Any]:
         logger.info("Starting full AI pipeline")

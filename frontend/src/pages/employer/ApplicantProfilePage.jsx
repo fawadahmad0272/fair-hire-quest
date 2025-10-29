@@ -4,23 +4,30 @@ import api from "../../api";
 import Spinner from "../../components/employerDashboard/Spinner";
 
 export default function ApplicantProfile() {
-  //  const { userId } = useParams();
   const location = useLocation();
   const queryParams = new URLSearchParams(location.search);
   const status = queryParams.get("status");
 
-  const [applicant, setApplicant] = useState(null);
-  const [loading, setLoading] = useState(true);
+  const { jobId, userId } = useParams();
+
+  // Preloaded data from Link state
+  const preloadedParsedData = location.state?.parsedData || null;
+
+  const [applicant, setApplicant] = useState(
+    preloadedParsedData ? { parsed_data: preloadedParsedData } : null
+  );
+  const [loading, setLoading] = useState(!preloadedParsedData); // agar data hai to loading false
   const [error, setError] = useState("");
-
-  const { jobId, userId } = useParams(); // You’ll need to add jobId to route params
-
   const [isHired, setIsHired] = useState(false);
 
   useEffect(() => {
+    if (preloadedParsedData) return; // no need to fetch again
+
     const fetchApplicant = async () => {
       try {
         const res = await api.get(`/employer/applicant/${jobId}/${userId}`);
+        console.log("Full API data:", res.data);
+        console.log("parsed_data from API:", res.data.parsed_data);
         setApplicant(res.data);
       } catch (err) {
         setError("Failed to load applicant profile");
@@ -30,7 +37,7 @@ export default function ApplicantProfile() {
       }
     };
     fetchApplicant();
-  }, [jobId, userId]);
+  }, [jobId, userId, preloadedParsedData]);
 
   if (loading) return <Spinner />;
   if (error) return <p className="text-red-500 text-center mt-6">{error}</p>;
@@ -39,6 +46,8 @@ export default function ApplicantProfile() {
       <p className="text-gray-500 text-center mt-6">No applicant data found.</p>
     );
   const parsed = applicant.parsed_data || {};
+  console.log("Full parsed_data:", parsed);
+
   console.log("🔍 Parsed Projects", parsed.projects);
   console.log("📚 Education", parsed.education);
   console.log("👨‍💼 Experience", parsed.experience);
